@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Placa De Vídeo MSI RTX 3050 LP OC NVIDIA Geforce 6GB GDDR6",
+    "preco": "R$1.582,00",
+    "link": "https://meli.la/2wEZjq4",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_935641-MLA99453190476_112025-F.jpg"
+  },
+  {
     "titulo": "Monitor Gamer Curvo Samsung Odyssey 34\" G5 165 Hz 1ms Ultrawide Preto",
     "preco": "R$1.582,00",
     "link": "https://meli.la/2B1aHWX",
@@ -313,13 +319,5 @@
     "precoOriginal": "R$599,90",
     "desconto": 53,
     "imagem": "https://m.media-amazon.com/images/I/71YEF3ZjzkL._AC_SL1500_.jpg"
-  },
-  {
-    "titulo": "GameSir X2s Type-C Controlador de jogos movel para Android e iPhone 15 (USB-C) (preco Prime)",
-    "preco": "R$195,78",
-    "link": "https://www.amazon.com.br/dp/B0CRTMNQBL?tag=int3ch02-20",
-    "precoOriginal": "R$229,00",
-    "desconto": 15,
-    "imagem": "https://m.media-amazon.com/images/I/517zyogdvoL._AC_SL1000_.jpg"
   }
 ]
