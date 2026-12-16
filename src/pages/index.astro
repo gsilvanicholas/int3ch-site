@@ -13,7 +13,7 @@ const noticias = await getPublishedNoticias();
 let ofertas: Oferta[] = [];
 let totalOfertas = 0;
 try {
-  const resultado = await getOfertasRecentesComTotal(4, 4);
+  const resultado = await getOfertasRecentesComTotal(8, 4);
   ofertas = resultado.amostra;
   totalOfertas = resultado.total;
 } catch {
@@ -73,7 +73,8 @@ function tempoRelativo(data: Date): string {
   const diffH = Math.floor(diffMin / 60);
   if (diffH < 24) return `há ${diffH} h`;
   const diffD = Math.floor(diffH / 24);
-  return `há ${diffD} d`;
+  // data muito antiga so faz o site parecer parado
+  return diffD <= 14 ? `há ${diffD} d` : '';
 }
 
 interface ItemFeed {
@@ -119,13 +120,8 @@ const itensNoticia: ItemFeed[] = noticias.slice(0, 6).map((n) => ({
   tempo: tempoRelativo(n.data.pubDate),
 }));
 
-const feed: ItemFeed[] = [];
-const maxLen = Math.max(itensOferta.length, itensPost.length, itensNoticia.length);
-for (let i = 0; i < maxLen; i++) {
-  if (itensOferta[i]) feed.push(itensOferta[i]);
-  if (itensNoticia[i]) feed.push(itensNoticia[i]);
-  if (itensPost[i]) feed.push(itensPost[i]);
-}
+// ofertas primeiro (e o que muda todo dia), depois noticias e artigos
+const feed: ItemFeed[] = [...itensOferta, ...itensNoticia.slice(0, 4), ...itensPost.slice(0, 4)];
 
 ---
 <BaseLayout
@@ -147,24 +143,6 @@ for (let i = 0; i < maxLen; i++) {
         </div>
       </section>
     )}
-
-    <section class="max-w-[1600px] mx-auto px-4 sm:px-6 py-10">
-      <h2 class="text-2xl font-bold text-text">Ferramentas em destaque</h2>
-      <p class="text-muted text-sm mt-1">As ferramentas mais usadas do site, direto na página inicial.</p>
-      <div class="grid sm:grid-cols-3 gap-5 mt-6">
-        {ferramentas.map((f) => (
-          <a href={f.href} class="group rounded-2xl border border-line bg-panel p-6 hover:border-brand/50 hover:-translate-y-1 transition-all duration-300">
-            <span class={`text-xs font-bold px-2.5 py-1 rounded-full ${corClasses[f.cor].badge}`}>{f.categoria}</span>
-            <div class={`w-11 h-11 rounded-xl mt-4 flex items-center justify-center ${corClasses[f.cor].chip}`}>
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" set:html={f.icone} />
-            </div>
-            <h3 class="font-bold text-text mt-4 group-hover:text-brand-2 transition-colors">{f.titulo}</h3>
-            <p class="text-muted text-sm mt-2">{f.resumo}</p>
-            <span class="text-brand-2 text-sm font-semibold mt-4 inline-block">Abrir ferramenta →</span>
-          </a>
-        ))}
-      </div>
-    </section>
 
     <section class="max-w-[1600px] mx-auto px-4 sm:px-6 py-10 grid lg:grid-cols-[5fr_2fr] gap-10 items-start">
       <div>
@@ -233,6 +211,23 @@ for (let i = 0; i < maxLen; i++) {
             ))}
           </div>
         </div>
+      </div>
+    </section>
+    <section class="max-w-[1600px] mx-auto px-4 sm:px-6 py-10">
+      <h2 class="text-2xl font-bold text-text">Ferramentas em destaque</h2>
+      <p class="text-muted text-sm mt-1">As ferramentas mais usadas do site, direto na página inicial.</p>
+      <div class="grid sm:grid-cols-3 gap-5 mt-6">
+        {ferramentas.map((f) => (
+          <a href={f.href} class="group rounded-2xl border border-line bg-panel p-6 hover:border-brand/50 hover:-translate-y-1 transition-all duration-300">
+            <span class={`text-xs font-bold px-2.5 py-1 rounded-full ${corClasses[f.cor].badge}`}>{f.categoria}</span>
+            <div class={`w-11 h-11 rounded-xl mt-4 flex items-center justify-center ${corClasses[f.cor].chip}`}>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" set:html={f.icone} />
+            </div>
+            <h3 class="font-bold text-text mt-4 group-hover:text-brand-2 transition-colors">{f.titulo}</h3>
+            <p class="text-muted text-sm mt-2">{f.resumo}</p>
+            <span class="text-brand-2 text-sm font-semibold mt-4 inline-block">Abrir ferramenta →</span>
+          </a>
+        ))}
       </div>
     </section>
 </BaseLayout>
