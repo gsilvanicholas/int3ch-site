@@ -1,0 +1,73 @@
+---
+// Pagina de chegada dos anuncios e da bio: um unico objetivo, entrar no canal.
+// Os cliques nos botoes ja sao contados pelo GA4 (click_whatsapp / click_telegram
+// no BaseLayout). Links de anuncio devem usar ?utm_source=...&utm_medium=...
+export const prerender = false;
+
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getOfertasRecentes, type Oferta } from '../lib/ofertas';
+
+const WHATSAPP = 'https://whatsapp.com/channel/0029Vb93GE21yT2DF9VqwH3e';
+const TELEGRAM = 'https://t.me/int3ch';
+
+let exemplos: Oferta[] = [];
+try {
+  exemplos = (await getOfertasRecentes(3, 6)).filter((o) => o.imagem).slice(0, 3);
+} catch {
+  // sem exemplos a pagina continua funcionando
+}
+---
+<BaseLayout
+  title="Ofertas de hardware no seu WhatsApp"
+  description="Canal gratuito com ofertas e cupons de hardware e periféricos de marcas conhecidas. Entre pelo WhatsApp ou Telegram."
+  semMenu
+>
+  <section class="max-w-md mx-auto px-5 pt-10 pb-12 text-center">
+    <img src="/logo.png" alt="iNT3CH" class="h-9 mx-auto mb-8" />
+
+    <h1 class="text-3xl sm:text-4xl font-extrabold text-text leading-tight mb-4">
+      Ofertas de hardware <span class="text-brand-2">antes de esgotar</span>
+    </h1>
+    <p class="text-muted mb-8">
+      Placa de vídeo, processador, monitor, teclado, mouse e headset de marcas conhecidas. Canal gratuito.
+    </p>
+
+    <a href={WHATSAPP} target="_blank" rel="noopener"
+      class="block w-full rounded-full bg-[#25d366] text-[#06210f] font-extrabold text-lg py-4 mb-3 hover:brightness-105 transition">
+      Entrar no canal do WhatsApp
+    </a>
+    <a href={TELEGRAM} target="_blank" rel="noopener"
+      class="block w-full rounded-full border-2 border-[#2aabee] text-text font-bold py-3.5 hover:bg-[#2aabee]/10 transition">
+      Prefiro o Telegram
+    </a>
+
+    <ul class="text-left mt-10 space-y-3 text-text">
+      <li>✅ Ofertas várias vezes por dia</li>
+      <li>🎟️ Cupons do dia reunidos em um post</li>
+      <li>🔎 Só marca conhecida, nada de produto genérico</li>
+    </ul>
+
+    {exemplos.length > 0 && (
+      <div class="mt-10 text-left">
+        <h2 class="text-sm font-bold uppercase tracking-wide text-muted mb-3">Saiu no canal</h2>
+        <ul class="space-y-3">
+          {exemplos.map((o) => (
+            <li class="flex items-center gap-4 rounded-2xl border border-muted/25 p-3">
+              <img src={o.imagem} alt="" loading="lazy" class="w-16 h-16 rounded-xl bg-white object-contain shrink-0" />
+              <div class="min-w-0">
+                <p class="text-sm text-text line-clamp-2">{o.titulo}</p>
+                <p class="font-extrabold text-brand-2">{o.preco}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <p class="text-xs text-muted mt-3">O preço pode mudar na loja a qualquer momento.</p>
+      </div>
+    )}
+
+    <a href={WHATSAPP} target="_blank" rel="noopener"
+      class="block w-full text-center rounded-full bg-[#25d366] text-[#06210f] font-extrabold text-lg py-4 mt-10 hover:brightness-105 transition">
+      Entrar no canal do WhatsApp
+    </a>
+  </section>
+</BaseLayout>

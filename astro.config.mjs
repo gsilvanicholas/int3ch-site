@@ -82,6 +82,7 @@ export default defineConfig({
         `${SITE}/noticias`,
         ...NOTICIAS.map((slug) => `${SITE}/noticias/${slug}`),
         `${SITE}/ofertas`,
+        `${SITE}/entrar`,
         ...GUIAS.map((slug) => `${SITE}/funis/${slug}`),
       ],
     }),

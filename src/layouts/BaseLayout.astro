@@ -7,8 +7,9 @@ import { ClientRouter } from 'astro:transitions';
 interface Props {
   title: string;
   description: string;
+  semMenu?: boolean; // paginas de chegada de anuncio, sem cabecalho
 }
-const { title, description } = Astro.props;
+const { title, description, semMenu = false } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL('/og-image.png', Astro.site);
 ---
@@ -105,7 +106,7 @@ const ogImage = new URL('/og-image.png', Astro.site);
     <ClientRouter />
   </head>
   <body class="min-h-screen flex flex-col font-sans antialiased">
-    <Header />
+    {!semMenu && <Header />}
     <main class="flex-1 w-full">
       <slot />
     </main>
