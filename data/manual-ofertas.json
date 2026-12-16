@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Headset Gamer, Razer BlackShark V2 X - Drivers TriForce 50 mm, Som 7.1 Surround, Microfone HyperClear Cardioide, Conector 3,5 mm, Ultraleve 240 g, Preto",
+    "preco": "R$296,21",
+    "link": "https://meli.la/2idfCKi",
+    "precoOriginal": "R$399,99",
+    "desconto": 26,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_922242-MLA113387911608_072026-F.jpg"
+  },
+  {
     "titulo": "Teclado Mecânico Gamer Sem Fio Attack Shark X66 Star Black",
     "preco": "R$257,73",
     "link": "https://meli.la/16Fvbt1",
@@ -301,13 +309,5 @@
     "precoOriginal": "R$699,00",
     "desconto": 34,
     "imagem": "https://m.media-amazon.com/images/I/412S5CxpfAL._AC_SL1500_.jpg"
-  },
-  {
-    "titulo": "Headphone HB200 Bluetooth Preto Pulse PH430 (preco Prime)",
-    "preco": "R$79,89",
-    "link": "https://www.amazon.com.br/dp/B0D37YTSHG?tag=int3ch02-20",
-    "precoOriginal": "R$139,90",
-    "desconto": 43,
-    "imagem": "https://m.media-amazon.com/images/I/41IRMonUPYL._AC_SL1000_.jpg"
   }
 ]
