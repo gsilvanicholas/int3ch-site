@@ -44,6 +44,7 @@ const NOTICIAS = [
   'steam-setembro-2026-rtx-5070-32gb-ram',
   'pichau-arena-2026-joinville',
   'pimax-spation-mini-pc-steamos',
+  'sapphire-alerta-preco-radeon-rx-9000',
 ];
 
 // Guias (funis) tambem sao SSR - mesma lista manual. Atualizar ao adicionar
