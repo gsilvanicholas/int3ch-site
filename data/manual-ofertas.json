@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Headset Gamer Razer Kraken Kitty V3 X Preto Preto",
+    "preco": "R$533,50",
+    "link": "https://meli.la/2L4LVpY",
+    "precoOriginal": "R$599,99",
+    "desconto": 11,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_767792-MLA96902168516_112025-F.jpg"
+  },
+  {
     "titulo": "Teclado Mecânico Ajazz Ak820 75% Hot Swappable Retroiluminado Preto",
     "preco": "R$229,12",
     "link": "https://meli.la/2UL1C79",
@@ -301,13 +309,5 @@
     "precoOriginal": "R$129,53",
     "desconto": 10,
     "imagem": "https://m.media-amazon.com/images/I/71jE7BL6LIL._AC_SL1500_.jpg"
-  },
-  {
-    "titulo": "Cadeira Gamer Fox Racer ate 130kg com RGB e Iluminacao LED, almofadas, Reclinavel, Preta",
-    "preco": "R$436,05",
-    "link": "https://www.amazon.com.br/dp/B09RNGCHT8?tag=int3ch02-20",
-    "precoOriginal": "R$688,77",
-    "desconto": 37,
-    "imagem": "https://m.media-amazon.com/images/I/51ezTsYlVJL._AC_SL1000_.jpg"
   }
 ]
