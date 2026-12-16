@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4",
+    "preco": "R$569,00",
+    "link": "https://meli.la/2UUEXqi",
+    "precoOriginal": "R$799,00",
+    "desconto": 29,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_823694-MLA115010793575_072026-F.jpg"
+  },
+  {
     "titulo": "Teclado para Notebook compatível com Apple Macbook A1466 Inglês Internacional - US",
     "preco": "R$56,00",
     "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F392651618%2F25646330987",
@@ -311,13 +319,5 @@
     "preco": "R$346,15",
     "link": "https://www.amazon.com.br/dp/B0GJ7GG3YV?tag=int3ch02-20",
     "imagem": "https://m.media-amazon.com/images/I/61dvkSHMZoL._AC_SL1200_.jpg"
-  },
-  {
-    "titulo": "Mouse Gamer Redragon Cobra V3 Preto RGB PMW3327 10000DPI M711 V3",
-    "preco": "R$80,32",
-    "link": "https://www.amazon.com.br/dp/B07Q437WXK?tag=int3ch02-20",
-    "precoOriginal": "R$119,90",
-    "desconto": 33,
-    "imagem": "https://m.media-amazon.com/images/I/61saZHQI52L._AC_SL1500_.jpg"
   }
 ]
