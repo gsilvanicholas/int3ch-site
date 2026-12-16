@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Teclado Mecânico Ajazz Ak820 75% Hot Swappable Retroiluminado Preto",
+    "preco": "R$229,12",
+    "link": "https://meli.la/2UL1C79",
+    "precoOriginal": "R$299,00",
+    "desconto": 23,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_666965-MLA118949722611_102026-F.jpg"
+  },
+  {
     "titulo": "Monitor Gamer LG UltraGear 24”IPS Full HD 180Hz 1ms (GtG) NVIDIA G-SYNC AMD FreeSync HDR10 sRGB 99% HDMI DisplayPort, Preto- 24GS60F",
     "preco": "R$911,00",
     "link": "https://meli.la/2YesbDg",
@@ -301,13 +309,5 @@
     "precoOriginal": "R$688,77",
     "desconto": 37,
     "imagem": "https://m.media-amazon.com/images/I/51ezTsYlVJL._AC_SL1000_.jpg"
-  },
-  {
-    "titulo": "Gigabyte B650M GAMING WIFI Placa-Mae Micro-ATX, Socket AM5, DDR5, para AMD Ryzen Serie 7000/8000/9000 (preco Prime)",
-    "preco": "R$713,11",
-    "link": "https://www.amazon.com.br/dp/B0D5NM5184?tag=int3ch02-20",
-    "precoOriginal": "R$937,32",
-    "desconto": 24,
-    "imagem": "https://m.media-amazon.com/images/I/61bqSMeAWGL._AC_SL1280_.jpg"
   }
 ]
