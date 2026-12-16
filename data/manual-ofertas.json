@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Notebook Acer Aspire Go 15 I5 8gb 256gb 15,6   Ag15-71p-54j6 Cinza",
+    "preco": "R$2.903,00",
+    "link": "https://meli.la/1B2ePxb",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_730219-MLB109376576427_032026-F.jpg"
+  },
+  {
     "titulo": "Headset Gamer Razer Kraken Kitty V3 X Preto Preto",
     "preco": "R$533,50",
     "link": "https://meli.la/2L4LVpY",
@@ -301,13 +307,5 @@
     "preco": "R$844,55",
     "link": "https://www.amazon.com.br/dp/B0HC8LP3JZ?tag=int3ch02-20",
     "imagem": "https://m.media-amazon.com/images/I/51kef+krBEL._AC_SL1000_.jpg"
-  },
-  {
-    "titulo": "Gabinete Gamer Kalkan Alfern Lite Preto ATX Mid Tower Sem Fans, Janela Lateral Acrilico, USB 3.0, Frente Mesh KLK00088",
-    "preco": "R$116,59",
-    "link": "https://www.amazon.com.br/dp/B0GTW7H1BC?tag=int3ch02-20",
-    "precoOriginal": "R$129,53",
-    "desconto": 10,
-    "imagem": "https://m.media-amazon.com/images/I/71jE7BL6LIL._AC_SL1500_.jpg"
   }
 ]
