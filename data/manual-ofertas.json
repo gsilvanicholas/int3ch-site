@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Notebook Acer Aspire Go 15.3'' Core I5-1334u 8gb Ddr5 Ssd 256gb Linux - Ag15-51p-54ev Azul-petróleo",
+    "preco": "R$3.299,00",
+    "link": "https://meli.la/32EQqk7",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_841838-MLA99932049263_112025-F.jpg"
+  },
+  {
     "titulo": "Teclado Mecânico Aula F108 Pro Tri Mode Gamer Seiya Axis Black Shadow Inglês Internacional",
     "preco": "R$379,15",
     "link": "https://meli.la/15zUQ2c",
@@ -297,13 +303,5 @@
     "preco": "R$2.639,99",
     "link": "https://www.amazon.com.br/dp/B0F8H4RWB8?tag=int3ch02-20",
     "imagem": "https://m.media-amazon.com/images/I/71n1ZJMVzGL._AC_SL1500_.jpg"
-  },
-  {
-    "titulo": "Placa de Video ASRock Radeon RX 7600 Challenger OC, 8GB GDDR6, 128-Bit, FSR, Ray Tracing, Preto",
-    "preco": "R$1.839,99",
-    "link": "https://www.amazon.com.br/dp/B0C626FFG2?tag=int3ch02-20",
-    "precoOriginal": "R$2.149,99",
-    "desconto": 14,
-    "imagem": "https://m.media-amazon.com/images/I/612GZBgV5TL._AC_SL1200_.jpg"
   }
 ]
