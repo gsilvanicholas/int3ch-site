@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Conjunto roteador sem fio Twibi Force AX Intelbras",
+    "preco": "R$539,63",
+    "link": "https://meli.la/1MSXZJD",
+    "precoOriginal": "R$781,95",
+    "desconto": 31,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_795491-MLA99501138062_112025-F.jpg"
+  },
+  {
     "titulo": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
     "preco": "R$507,30",
     "link": "https://meli.la/27DezEQ",
@@ -301,13 +309,5 @@
     "precoOriginal": "R$4.507,00",
     "desconto": 14,
     "imagem": "https://m.media-amazon.com/images/I/61DzBFiq6yL._AC_SL1500_.jpg"
-  },
-  {
-    "titulo": "Caixa de Som Speaker AIWA SP-05-LB 30W Bluetooth IPX5 (preco Prime)",
-    "preco": "R$290,00",
-    "link": "https://www.amazon.com.br/dp/B0FHYLZ7W1?tag=int3ch02-20",
-    "precoOriginal": "R$330,00",
-    "desconto": 12,
-    "imagem": "https://m.media-amazon.com/images/I/818o0JxXW8L._AC_SL1500_.jpg"
   }
 ]
