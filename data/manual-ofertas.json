@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
+    "preco": "R$507,30",
+    "link": "https://meli.la/27DezEQ",
+    "precoOriginal": "R$899,00",
+    "desconto": 44,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_652104-MLA96195278152_102025-F.jpg"
+  },
+  {
     "titulo": "Kit Teclado E Mouse Sem Fio Hp Cs10 Black",
     "preco": "R$152,16",
     "link": "https://meli.la/1YFD8K8",
@@ -301,13 +309,5 @@
     "precoOriginal": "R$330,00",
     "desconto": 12,
     "imagem": "https://m.media-amazon.com/images/I/818o0JxXW8L._AC_SL1500_.jpg"
-  },
-  {
-    "titulo": "LG UltraGear Monitor Gamer 27'' IPS 240Hz 1ms (GtG) Full HD, sRGB 99%, HDMI 2.0, G-SYNC, FreeSync Premium",
-    "preco": "R$1.091,55",
-    "link": "https://www.amazon.com.br/dp/B0GNDP4LTL?tag=int3ch02-20",
-    "precoOriginal": "R$1.699,85",
-    "desconto": 36,
-    "imagem": "https://m.media-amazon.com/images/I/61SrxpFHcDL._AC_SL1200_.jpg"
   }
 ]
