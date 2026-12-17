@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Notebook Lenovo Ideapad Slim 3 Intel Core 3 8gb 256gb W11 Luna Grey",
+    "preco": "R$3.020,00",
+    "link": "https://meli.la/2dTVHZN",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_691412-MLA99839019001_112025-F.jpg"
+  },
+  {
     "titulo": "TP-Link Deco X50(3-pack) Roteador Mesh Wifi6 AX3000 Cobre até 600m²",
     "preco": "R$1.048,00",
     "link": "https://meli.la/2S17ehH",
@@ -300,14 +306,5 @@
     "precoOriginal": "R$447,50",
     "desconto": 33,
     "imagem": "https://m.media-amazon.com/images/I/619T-Fp+EkL._AC_SL1500_.jpg"
-  },
-  {
-    "titulo": "Controle Gamer Machenike G3 V2 com Dock, Hall Effect, para PC, Android, iPhone e Nintendo Switch",
-    "preco": "R$98,38",
-    "link": "https://s.click.aliexpress.com/e/_c4LtvMdf",
-    "precoOriginal": "R$115,59",
-    "desconto": 15,
-    "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S4abcba0839e345ce848a65796b89e7dbw.jpg",
-    "cupom": "BRCD1"
   }
 ]
