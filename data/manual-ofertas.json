@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Monitor Gamer LG 22  22u403a  Full Hd 120hz 1ms Hdmi Preto Preto 127/220v",
+    "preco": "R$414,39",
+    "link": "https://meli.la/11VEQL1",
+    "precoOriginal": "R$699,00",
+    "desconto": 41,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_827650-MLB117078879619_092026-F.jpg"
+  },
+  {
     "titulo": "Notebook Lenovo Ideapad Slim 3 Intel Core 3 8gb 256gb W11 Luna Grey",
     "preco": "R$3.020,00",
     "link": "https://meli.la/2dTVHZN",
@@ -298,13 +306,5 @@
     "desconto": 19,
     "imagem": "https://m.media-amazon.com/images/I/61EwP1HwXlL._AC_SL1500_.jpg",
     "cupom": "NOITEPRIME"
-  },
-  {
-    "titulo": "Headset Gamer Redragon Zeus Pro Preto Sem Fio 7.1 H510-PRO (preco Prime)",
-    "preco": "R$299,00",
-    "link": "https://www.amazon.com.br/dp/B0CNKVYLF5?tag=int3ch02-20",
-    "precoOriginal": "R$447,50",
-    "desconto": 33,
-    "imagem": "https://m.media-amazon.com/images/I/619T-Fp+EkL._AC_SL1500_.jpg"
   }
 ]
