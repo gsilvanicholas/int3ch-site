@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "TP-Link Deco X50(3-pack) Roteador Mesh Wifi6 AX3000 Cobre até 600m²",
+    "preco": "R$1.048,00",
+    "link": "https://meli.la/2S17ehH",
+    "precoOriginal": "R$1.349,00",
+    "desconto": 22,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_695526-MLA99964513811_112025-F.jpg"
+  },
+  {
     "titulo": "Conjunto roteador sem fio Twibi Force AX Intelbras",
     "preco": "R$539,63",
     "link": "https://meli.la/1MSXZJD",
@@ -301,13 +309,5 @@
     "desconto": 15,
     "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S4abcba0839e345ce848a65796b89e7dbw.jpg",
     "cupom": "BRCD1"
-  },
-  {
-    "titulo": "Samsung Galaxy S25 Edge 5G, 512GB, 12GB RAM, Camera 200MP",
-    "preco": "R$3.865,55",
-    "link": "https://www.amazon.com.br/dp/B0F8PP7VMS?smid=ALWWYP7RC31TD&tag=int3ch02-20",
-    "precoOriginal": "R$4.507,00",
-    "desconto": 14,
-    "imagem": "https://m.media-amazon.com/images/I/61DzBFiq6yL._AC_SL1500_.jpg"
   }
 ]
