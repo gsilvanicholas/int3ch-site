@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Placa-mãe Am4 Msi B550m A Pro Msi",
+    "preco": "R$553,66",
+    "link": "https://meli.la/198w6pc",
+    "precoOriginal": "R$873,64",
+    "desconto": 37,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_752599-MLA100010456343_122025-F.jpg"
+  },
+  {
     "titulo": "Monitor Gamer Gigabyte 24.5 GS25F14 SS IPS 144Hz 1ms Full HD HDMI Display Port FreeSync HDR",
     "preco": "R$546,00",
     "link": "https://meli.la/1HJHUYH",
@@ -293,14 +301,5 @@
     "desconto": 10,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_932631-MLA96073227449_102025-V.webp",
     "cupom": "MELIMAIS"
-  },
-  {
-    "titulo": "Placa de Video ASRock Radeon RX 7600 8GB Challenger OC GDDR6 HDMI 2.1",
-    "preco": "R$1.799,00",
-    "link": "https://www.mercadolivre.com.br/placa-de-video-asrock-radeon-rx-7600-8gb-challenger-oc-gddr6-hdmi-21/p/MLB26915018?pdp_filters=item_id%3AMLB7761665108&matt_tool_id=36099038",
-    "precoOriginal": "R$1.999,00",
-    "desconto": 10,
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_943539-MLA99518576410_112025-V.webp",
-    "cupom": "BOLSOCHEIO"
   }
 ]
