@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Mouse Gamer Sem Fio Logitech G305 LIGHTSPEED com 6 Botões Programáveis e Até 12.000 DPI - Branco",
+    "preco": "R$163,12",
+    "link": "https://meli.la/1ueht8L",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_601364-MLA99387772682_112025-F.jpg"
+  },
+  {
     "titulo": "Bambu Lab Impressora 3d A1 Combo Com Ams cor Branco",
     "preco": "R$4.284,00",
     "link": "https://meli.la/1qptEro",
@@ -289,14 +295,5 @@
     "desconto": 11,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_614464-MLB116991128379_082026-V.webp",
     "cupom": "MELIMAIS250"
-  },
-  {
-    "titulo": "Mouse Gamer Redragon Astrolabe Lite Preto PAW3313 10000 DPI Sem Fio Tri-Mode USB 2.4GHz Bluetooth, USB Tipo-C, Estrutura Perfurada Honeycomb 49g",
-    "preco": "R$53,00",
-    "link": "https://www.amazon.com.br/dp/B0G4VCY39X?tag=int3ch02-20",
-    "precoOriginal": "R$83,11",
-    "desconto": 36,
-    "imagem": "https://m.media-amazon.com/images/I/71paPjEiEjL._AC_SL1500_.jpg",
-    "cupom": "AMOPRIME15"
   }
 ]
