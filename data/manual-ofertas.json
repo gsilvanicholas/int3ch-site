@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Impressora 3d Anycubic Kobra X Multicor",
+    "preco": "R$3.449,00",
+    "link": "https://meli.la/15jdNer",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_602331-MLA119071761800_112026-F.jpg"
+  },
+  {
     "titulo": "Impressora 3d Bambu Lab A1 Mini Combo - A1MC",
     "preco": "R$2.903,00",
     "link": "https://meli.la/2ZALE37",
@@ -286,13 +292,5 @@
     "precoOriginal": "R$799,00",
     "desconto": 29,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_823694-MLA115010793575_072026-F.jpg"
-  },
-  {
-    "titulo": "Fonte Pichau Stardust, 650W, Full Modular, Cybenetics Bronze, Preto, PG-ST650-BK01",
-    "preco": "R$373,90",
-    "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627750190%2F22098050801",
-    "precoOriginal": "R$724,69",
-    "desconto": 48,
-    "imagem": "/ofertas/fonte-pichau-stardust-650w-full-modular-cybenetics-bronze-pr.jpg"
   }
 ]
