@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Headset Gamer Sem Fio Logitech G522 LIGHTSPEED - Preto",
+    "preco": "R$739,41",
+    "link": "https://meli.la/2BMoPqK",
+    "precoOriginal": "R$1.099,00",
+    "desconto": 33,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_838906-MLA109889734407_032026-F.jpg"
+  },
+  {
     "titulo": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB",
     "preco": "R$778,00",
     "link": "https://meli.la/15usb2W",
@@ -292,15 +300,6 @@
     "preco": "R$4.973,00",
     "link": "https://meli.la/2K6gDFJ",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_666984-MLA99504982496_112025-O.webp",
-    "cupom": "BOLSOCHEIO"
-  },
-  {
-    "titulo": "Placa De Vídeo Superframe Nvidia Geforce Rtx 3070 Epic 8GB",
-    "preco": "R$2.155,00",
-    "link": "https://meli.la/2yLDWnR",
-    "precoOriginal": "R$2.342,41",
-    "desconto": 8,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_828652-MLA115309669085_072026-O.webp",
     "cupom": "BOLSOCHEIO"
   }
 ]
