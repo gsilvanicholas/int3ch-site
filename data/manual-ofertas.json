@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Monitor Gamer Gigabyte 24.5 GS25F14 SS IPS 144Hz 1ms Full HD HDMI Display Port FreeSync HDR",
+    "preco": "R$546,00",
+    "link": "https://meli.la/1HJHUYH",
+    "precoOriginal": "R$899,00",
+    "desconto": 39,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_791341-MLA118780704983_102026-F.jpg"
+  },
+  {
     "titulo": "Headset Gamer Sem Fio Logitech G522 LIGHTSPEED - Preto",
     "preco": "R$739,41",
     "link": "https://meli.la/2BMoPqK",
@@ -293,13 +301,6 @@
     "precoOriginal": "R$1.999,00",
     "desconto": 10,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_943539-MLA99518576410_112025-V.webp",
-    "cupom": "BOLSOCHEIO"
-  },
-  {
-    "titulo": "Placa de Vídeo Inno3D Nvidia GeForce RTX 5070 12GB GDDR6",
-    "preco": "R$4.973,00",
-    "link": "https://meli.la/2K6gDFJ",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_666984-MLA99504982496_112025-O.webp",
     "cupom": "BOLSOCHEIO"
   }
 ]
