@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Fonte MSI MAG A650GN II 650W 80 Plus Gold ATX 3.1",
+    "preco": "R$379,00",
+    "link": "https://meli.la/1EeDjFC",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_696988-MLA109968756871_042026-F.jpg"
+  },
+  {
     "titulo": "Monitor LG UltraWide - Tela IPS de 29\", 21:9, HDR10, sRGB 99%, 100Hz, Preto- 29WQ500B",
     "preco": "R$919,08",
     "link": "https://meli.la/1mDh4Zz",
@@ -284,13 +290,5 @@
     "preco": "R$1.582,00",
     "link": "https://meli.la/2wEZjq4",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_935641-MLA99453190476_112025-F.jpg"
-  },
-  {
-    "titulo": "Monitor Gamer Curvo Samsung Odyssey 34\" G5 165 Hz 1ms Ultrawide Preto",
-    "preco": "R$1.582,00",
-    "link": "https://meli.la/2B1aHWX",
-    "precoOriginal": "R$2.799,00",
-    "desconto": 43,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_929605-MLA99901220681_112025-F.jpg"
   }
 ]
