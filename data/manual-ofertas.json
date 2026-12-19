@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Impressora 3d Bambu Lab A1 Mini Combo - A1MC",
+    "preco": "R$2.903,00",
+    "link": "https://meli.la/2ZALE37",
+    "precoOriginal": "R$3.899,00",
+    "desconto": 26,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_772446-MLA116431904603_082026-F.jpg"
+  },
+  {
     "titulo": "Mouse Gamer Sem Fio Logitech G305 LIGHTSPEED com 6 Botões Programáveis e Até 12.000 DPI - Branco",
     "preco": "R$163,12",
     "link": "https://meli.la/1ueht8L",
@@ -286,14 +294,5 @@
     "precoOriginal": "R$724,69",
     "desconto": 48,
     "imagem": "/ofertas/fonte-pichau-stardust-650w-full-modular-cybenetics-bronze-pr.jpg"
-  },
-  {
-    "titulo": "Caixa de Som JBL Boombox 4 Bluetooth 210W IP68 Azul",
-    "preco": "R$1.988,00",
-    "link": "https://www.mercadolivre.com.br/caixa-de-som-jbl-boombox-4-bluetooth-210w-ip68--azul/up/MLBU5077242868?pdp_filters=item_id%3AMLB7568512262&matt_tool_id=36099038",
-    "precoOriginal": "R$2.223,00",
-    "desconto": 11,
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_614464-MLB116991128379_082026-V.webp",
-    "cupom": "MELIMAIS250"
   }
 ]
