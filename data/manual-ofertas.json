@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Monitor Dell De 24 - P2425h",
+    "preco": "R$978,92",
+    "link": "https://meli.la/287CSZf",
+    "precoOriginal": "R$1.199,00",
+    "desconto": 18,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_966189-MLA99465976046_112025-F.jpg"
+  },
+  {
     "titulo": "Monitor LG UltraFine - Tela IPS de 27” 4K UHD , HDR10 & DCI-P3 90% , 60Hz, 5ms (GtG), Super Resolution+, HDMI, DisplayPort, Preto - 27U711B",
     "preco": "R$1.160,00",
     "link": "https://meli.la/2VKheGT",
@@ -290,11 +298,5 @@
     "preco": "R$3.609,00",
     "link": "https://meli.la/19GTF4q",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_697816-MLA117490522445_092026-F.jpg"
-  },
-  {
-    "titulo": "Processador AMD Ryzen 7 5700 4.6GHz 8 Núcleos 16 Threads AM4",
-    "preco": "R$929,69",
-    "link": "https://meli.la/2j5bnMZ",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_796826-MLA99992353565_112025-F.jpg"
   }
 ]
