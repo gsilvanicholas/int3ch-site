@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4",
+    "preco": "R$597,91",
+    "link": "https://meli.la/1eggmND",
+    "precoOriginal": "R$756,32",
+    "desconto": 21,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_956174-MLA122186941244_122026-F.jpg"
+  },
+  {
     "titulo": "Impressora 3d Anycubic Kobra X Multicor",
     "preco": "R$3.449,00",
     "link": "https://meli.la/15jdNer",
@@ -284,13 +292,5 @@
     "precoOriginal": "R$999,90",
     "desconto": 32,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_878888-MLA99936604723_112025-F.jpg"
-  },
-  {
-    "titulo": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4",
-    "preco": "R$569,00",
-    "link": "https://meli.la/2UUEXqi",
-    "precoOriginal": "R$799,00",
-    "desconto": 29,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_823694-MLA115010793575_072026-F.jpg"
   }
 ]
