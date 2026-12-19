@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Roteador Deco BE22 Mesh Wi-fi 7 Dual Band Be3600 Com 3 Unidades TP-Link",
+    "preco": "R$1.315,00",
+    "link": "https://meli.la/1URSQYA",
+    "precoOriginal": "R$2.387,00",
+    "desconto": 45,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_805067-MLA93924267974_102025-F.jpg"
+  },
+  {
     "titulo": "Fonte MSI MAG A650GN II 650W 80 Plus Gold ATX 3.1",
     "preco": "R$379,00",
     "link": "https://meli.la/1EeDjFC",
@@ -284,11 +292,5 @@
     "preco": "R$2.999,00",
     "link": "https://meli.la/2JyczNF",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_742870-MLA117084431609_092026-F.jpg"
-  },
-  {
-    "titulo": "Placa De Vídeo MSI RTX 3050 LP OC NVIDIA Geforce 6GB GDDR6",
-    "preco": "R$1.582,00",
-    "link": "https://meli.la/2wEZjq4",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_935641-MLA99453190476_112025-F.jpg"
   }
 ]
