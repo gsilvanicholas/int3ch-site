@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Bambu Lab Impressora 3d A1 Combo Com Ams cor Branco",
+    "preco": "R$4.284,00",
+    "link": "https://meli.la/1qptEro",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_882099-MLA115349506785_072026-F.jpg"
+  },
+  {
     "titulo": "Placa-mãe Am4 Msi B550m A Pro Msi",
     "preco": "R$553,66",
     "link": "https://meli.la/198w6pc",
@@ -292,14 +298,5 @@
     "desconto": 36,
     "imagem": "https://m.media-amazon.com/images/I/71paPjEiEjL._AC_SL1500_.jpg",
     "cupom": "AMOPRIME15"
-  },
-  {
-    "titulo": "SSD 1TB Western Digital Green SN350 NVMe Gen3 M.2 2280 Azul",
-    "preco": "R$808,68",
-    "link": "https://www.mercadolivre.com.br/ssd-1tb-western-digital-green-sn350-nvme-gen3-m2-2280-azul/p/MLB54166677?matt_tool_id=36099038",
-    "precoOriginal": "R$900,68",
-    "desconto": 10,
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_932631-MLA96073227449_102025-V.webp",
-    "cupom": "MELIMAIS"
   }
 ]
