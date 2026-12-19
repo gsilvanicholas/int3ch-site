@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Monitor LG UltraWide - Tela IPS de 29\", 21:9, HDR10, sRGB 99%, 100Hz, Preto- 29WQ500B",
+    "preco": "R$919,08",
+    "link": "https://meli.la/1mDh4Zz",
+    "precoOriginal": "R$1.549,00",
+    "desconto": 41,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_863773-MLA96861169915_102025-F.jpg"
+  },
+  {
     "titulo": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4",
     "preco": "R$597,91",
     "link": "https://meli.la/1eggmND",
@@ -284,13 +292,5 @@
     "precoOriginal": "R$2.799,00",
     "desconto": 43,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_929605-MLA99901220681_112025-F.jpg"
-  },
-  {
-    "titulo": "Mouse Gamer Sem Fio Logitech G Pro X Superlight 2 Lightspeed, Switch Lightforce, Sensor 32k Dpi, 5 Botões Programáveis, Recarregável - Magenta Rosa",
-    "preco": "R$679,72",
-    "link": "https://meli.la/2XjbjQ8",
-    "precoOriginal": "R$999,90",
-    "desconto": 32,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_878888-MLA99936604723_112025-F.jpg"
   }
 ]
