@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Notebook Acer Aspire Go 15 Cinza com Processador Intel Core i5 13ª Geração 16GB de Memória RAM DDR5 Armazenamento 512GB SSD Tela 15.6\" Full HD Conexão Wi-Fi 6 Linux AG15-71P-5405",
+    "preco": "R$3.959,00",
+    "link": "https://meli.la/2o8juon",
+    "precoOriginal": "R$5.999,00",
+    "desconto": 34,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_702840-MLA99396320340_112025-F.jpg"
+  },
+  {
     "titulo": "Fonte Kalkan Maxpower 850w Atx 80 Plus Bronze Atx3.1 12vhpwr Preto",
     "preco": "R$310,00",
     "link": "https://meli.la/1tL1URr",
@@ -282,13 +290,5 @@
     "preco": "R$2.903,00",
     "link": "https://meli.la/1B2ePxb",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_730219-MLB109376576427_032026-F.jpg"
-  },
-  {
-    "titulo": "Headset Gamer Razer Kraken Kitty V3 X Preto Preto",
-    "preco": "R$533,50",
-    "link": "https://meli.la/2L4LVpY",
-    "precoOriginal": "R$599,99",
-    "desconto": 11,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_767792-MLA96902168516_112025-F.jpg"
   }
 ]
