@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Mouse King Pro 4k Gamer Preto Redragon",
+    "preco": "R$269,00",
+    "link": "https://meli.la/1nTuKuA",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_709542-MLA99397928184_112025-F.jpg"
+  },
+  {
     "titulo": "Monitor LG OLED UltraGear 27GX704A-B 27\", 240Hz, QuadHD 2K, 0.03ms (GtG), NVIDIA G-SYNC, AMD FreeSync Premium Pro, Vesa AdaptiveSync, HDR True Black 400",
     "preco": "R$3.664,00",
     "link": "https://meli.la/2BBtpos",
@@ -284,13 +290,5 @@
     "preco": "R$257,73",
     "link": "https://meli.la/16Fvbt1",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_879512-CBT111778331641_052026-F.jpg"
-  },
-  {
-    "titulo": "Notebook Samsung Galaxy Book4 I5- 1335u 512gb Np754xgj-kg3br",
-    "preco": "R$4.999,00",
-    "link": "https://meli.la/1DTPeow",
-    "precoOriginal": "R$8.999,00",
-    "desconto": 44,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_786401-MLA87775045192_072025-F.jpg"
   }
 ]
