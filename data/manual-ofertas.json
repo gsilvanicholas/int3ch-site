@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Lançamento Roteador Starlink Mini Original Fonte E Cabo",
+    "preco": "R$203,32",
+    "link": "https://meli.la/1uZbRL2",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_694989-MLB101298168846_122025-F.jpg"
+  },
+  {
     "titulo": "Notebook Acer Aspire Go 15 Cinza com Processador Intel Core i5 13ª Geração 16GB de Memória RAM DDR5 Armazenamento 512GB SSD Tela 15.6\" Full HD Conexão Wi-Fi 6 Linux AG15-71P-5405",
     "preco": "R$3.959,00",
     "link": "https://meli.la/2o8juon",
@@ -284,11 +290,5 @@
     "precoOriginal": "R$207,07",
     "desconto": 27,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_999287-CBT123014888083_122026-F.jpg"
-  },
-  {
-    "titulo": "Notebook Acer Aspire Go 15 I5 8gb 256gb 15,6   Ag15-71p-54j6 Cinza",
-    "preco": "R$2.903,00",
-    "link": "https://meli.la/1B2ePxb",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_730219-MLB109376576427_032026-F.jpg"
   }
 ]
