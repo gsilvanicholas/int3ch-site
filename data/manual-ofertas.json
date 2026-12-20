@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Impressora 3D Bambu Lab A1 Mini Alta Velocidade - A1M",
+    "preco": "R$2.130,00",
+    "link": "https://meli.la/1WR1dfc",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_645826-MLA100055769831_122025-F.jpg"
+  },
+  {
     "titulo": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabilizer, Dynamic Action Sync, Preto -24U411B",
     "preco": "R$521,55",
     "link": "https://meli.la/1xu8h5Y",
@@ -288,13 +294,5 @@
     "precoOriginal": "R$449,90",
     "desconto": 32,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_639844-MLA108660253190_032026-F.jpg"
-  },
-  {
-    "titulo": "Microfone Gamer USB Razer Seiren V3 Chroma Quartz Condensador Rosa",
-    "preco": "R$960,00",
-    "link": "https://meli.la/2Knks8w",
-    "precoOriginal": "R$1.249,00",
-    "desconto": 23,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_631589-MLA113389138934_072026-F.jpg"
   }
 ]
