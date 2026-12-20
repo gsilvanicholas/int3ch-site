@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Notebook ASUS Vivobook 15, AMD Ryzen 7 5825U, 16GB RAM, 512GB SSD, Linux KeepOS, Tela 15,6\" FHD, Cool Silver - M1502YA-NJ612",
+    "preco": "R$3.955,00",
+    "link": "https://meli.la/1xupChB",
+    "precoOriginal": "R$4.999,00",
+    "desconto": 21,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_601440-MLA100034623519_122025-F.jpg"
+  },
+  {
     "titulo": "Filamento Pla Impressão 3d High Speed 1kg Onyon3d 1.75mm Ful Branco Porcelana",
     "preco": "R$94,39",
     "link": "https://meli.la/1QKVw3W",
@@ -284,13 +292,5 @@
     "precoOriginal": "R$1.199,00",
     "desconto": 24,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_817281-MLA107167838581_022026-F.jpg"
-  },
-  {
-    "titulo": "Headset Gamer, Razer BlackShark V2 X - Drivers TriForce 50 mm, Som 7.1 Surround, Microfone HyperClear Cardioide, Conector 3,5 mm, Ultraleve 240 g, Preto",
-    "preco": "R$296,21",
-    "link": "https://meli.la/2idfCKi",
-    "precoOriginal": "R$399,99",
-    "desconto": 26,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_922242-MLA113387911608_072026-F.jpg"
   }
 ]
