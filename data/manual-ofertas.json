@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Impressora 3d Creality 3d Ender-3 V3 Se",
+    "preco": "R$1.599,00",
+    "link": "https://meli.la/212jxwg",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_625693-MLA99485821354_112025-F.jpg"
+  },
+  {
     "titulo": "Monitor Gamer LG UltraGear Curvo 34\"- QuadHD 2K, UltraWide 1800R, 160Hz, 1ms (MBR), AMD FreeSync Premium, HDR10, MaxxAudio, Preto -34G600A",
     "preco": "R$1.931,00",
     "link": "https://meli.la/2mvZjFh",
@@ -286,13 +292,5 @@
     "precoOriginal": "R$749,90",
     "desconto": 14,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_608838-MLB121703485541_112026-F.jpg"
-  },
-  {
-    "titulo": "Fonte Redragon Charge 650w 80+ Bronze Frc-650 Preto",
-    "preco": "R$278,91",
-    "link": "https://meli.la/1YZYLtp",
-    "precoOriginal": "R$397,08",
-    "desconto": 30,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_851523-MLA105599734506_012026-F.jpg"
   }
 ]
