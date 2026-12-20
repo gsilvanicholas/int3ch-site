@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "LG UltraGear Monitor Gamer 25\" IPS 200Hz, 1ms (GtG), Full HD (1920x1080), HDR10, NVIDIA G-SYNC AMD, FreeSync Premium, sRGB 99%, Preto - 25G523B",
+    "preco": "R$799,90",
+    "link": "https://meli.la/1hTuyDf",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_755874-MLA119779974189_102026-F.jpg"
+  },
+  {
     "titulo": "Notebook ASUS Vivobook 15, AMD Ryzen 7 5825U, 16GB RAM, 512GB SSD, Linux KeepOS, Tela 15,6\" FHD, Cool Silver - M1502YA-NJ612",
     "preco": "R$3.955,00",
     "link": "https://meli.la/1xupChB",
@@ -284,13 +290,5 @@
     "precoOriginal": "R$299,00",
     "desconto": 23,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_666965-MLA118949722611_102026-F.jpg"
-  },
-  {
-    "titulo": "Monitor Gamer LG UltraGear 24”IPS Full HD 180Hz 1ms (GtG) NVIDIA G-SYNC AMD FreeSync HDR10 sRGB 99% HDMI DisplayPort, Preto- 24GS60F",
-    "preco": "R$911,00",
-    "link": "https://meli.la/2YesbDg",
-    "precoOriginal": "R$1.199,00",
-    "desconto": 24,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_817281-MLA107167838581_022026-F.jpg"
   }
 ]
