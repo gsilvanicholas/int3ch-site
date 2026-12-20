@@ -1,29 +1,218 @@
 [
   {
-    "id": "57959389196",
-    "titulo": "Placa de Vídeo ASUS DUAL RX 9060 XT, 16GB, GDDR6, 128-bit, DUAL-RX9060XT-16G",
-    "preco": "R$5.699,00",
-    "precoOriginal": "R$6.623,75",
-    "desconto": 14,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-820mt-mnf2nn0tna4ld1",
-    "link": "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1001075556%2F57959389196&affiliate_id=18399060754&sub_id=int3ch"
+    "id": "23598636874",
+    "titulo": "Placa de Video Gigabyte GeForce RTX 5070 Gaming OC, 12GB, GDDR7, 192-bit, GV-N5070GAMING-OC-12GD",
+    "preco": "R$8.352,93",
+    "precoOriginal": "R$16.378,29",
+    "desconto": 49,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ravo-mawso960x74z0f",
+    "link": "https://s.shopee.com.br/AKd4Zg2IGw"
   },
   {
-    "id": "49411263713",
-    "titulo": "Placa Mãe Gigabyte B550M Aorus Elite, DDR4, AMD AM4, mATX, Chipset B550, 9MB55MAEL-00-G13",
-    "preco": "R$829,00",
-    "precoOriginal": "R$1.036,25",
+    "id": "58215218974",
+    "titulo": "Placa de Video GeForce NVIDIA PALIT RTX5080 16GB INFINITY 3 OC 3X - 256 BITS - HDMI/3X DP - NE75080U19T2-GB2035S",
+    "preco": "R$15.155,90",
+    "precoOriginal": "R$23.681,09",
+    "desconto": 36,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258w-mr8x23zt0ykh3a",
+    "link": "https://s.shopee.com.br/2BHMqfXNqb"
+  },
+  {
+    "id": "58200431434",
+    "titulo": "Placa de Video XFX Radeon RX 9070 XT Swift Triple Fan Gaming Edition,16GB,GDDR6,256-bit,RX-97TSWF3B9",
+    "preco": "R$8.705,87",
+    "precoOriginal": "R$12.993,84",
+    "desconto": 33,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821fu-mgs1jxcl4o3wc0",
+    "link": "https://s.shopee.com.br/5frF16bFKP"
+  },
+  {
+    "id": "48118879736",
+    "titulo": "Placa de Vídeo MSI GeForce RTX 5080 INSPIRE 3X BLACK OC 16GB GDDR7 PCIe 5.0 DLSS4 Ray Tracing 912-V531-686",
+    "preco": "R$15.958,90",
+    "precoOriginal": "R$19.702,35",
+    "desconto": 19,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825au-mu124vdu6u4id5",
+    "link": "https://s.shopee.com.br/AUwUlz1evz"
+  },
+  {
+    "id": "58219585064",
+    "titulo": "Placa de Video Gigabyte GeForce RTX 3060 Windforce OC, 12GB, GDDR6, 192-bit, GV-N3060WF2OC-12GD-REV2.0",
+    "preco": "R$3.242,90",
+    "precoOriginal": "R$5.230,48",
+    "desconto": 38,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-mttktejtx05ff5",
+    "link": "https://s.shopee.com.br/20xweMY1BY"
+  },
+  {
+    "id": "53708958737",
+    "titulo": "Placa de Vídeo NVIDIA GeForce INNO3D RTX5070 12GB TWIN X2  GDDR7  N50702-12D7-195064N",
+    "preco": "R$7.979,90",
+    "precoOriginal": "R$10.639,87",
+    "desconto": 25,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zv2-mn4mnzlzao769a",
+    "link": "https://s.shopee.com.br/5VXoonKh4v"
+  },
+  {
+    "id": "58204977875",
+    "titulo": "Smart Tv Monitor 43'' Samsung Fhd LS43F6000FGXZD Tizen - Preto",
+    "preco": "R$1.708,99",
+    "precoOriginal": "R$2.998,23",
+    "desconto": 43,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mv3hwxo5hgqo12",
+    "link": "https://s.shopee.com.br/4VfHd9xFf4"
+  },
+  {
+    "id": "44484956796",
+    "titulo": "Monitor Gamer Acer Nitro KG270 P0bi 27\" Full HD 144Hz 1ms",
+    "preco": "R$849,90",
+    "precoOriginal": "R$1.699,80",
+    "desconto": 50,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82595-mty6oj9r9yx32b",
+    "link": "https://s.shopee.com.br/AUwUm0NK6A"
+  },
+  {
+    "id": "23295165241",
+    "titulo": "Monitor Gamer SuperFrame Ace, 27 Pol, Quad HD, 144Hz, IPS, 5ms, Flicker-Free, Low Blue Light HDMI/VGA SF-MN-ACE27QSIFD1B",
+    "preco": "R$974,99",
+    "precoOriginal": "R$1.874,98",
+    "desconto": 48,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mvm44vh6emm811",
+    "link": "https://s.shopee.com.br/9pgnymPrRy"
+  },
+  {
+    "id": "58200136095",
+    "titulo": "Placa Mãe MSI B550M-A PRO, Chipset B550, AMD AM4, mATX, DDR4",
+    "preco": "R$704,99",
+    "precoOriginal": "R$1.409,98",
+    "desconto": 50,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259v-mgf72njilvdae1",
+    "link": "https://s.shopee.com.br/5VXoooFThR"
+  },
+  {
+    "id": "22899169013",
+    "titulo": "Placa Mãe Gigabyte B550M AORUS Elite, Chipset B550, AMD AM4, mATX, DDR4",
+    "preco": "R$854,99",
+    "precoOriginal": "R$1.613,19",
+    "desconto": 47,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f9-mgw6zose2v4d79",
+    "link": "https://s.shopee.com.br/5frF17EqMU"
+  },
+  {
+    "id": "43480610762",
+    "titulo": "Placa de Vídeo Asus GeForce RTX 5060 Ti OC Dual , 16GB, GDDR7, 128-bit, DUAL-RTX5060TI-O16G",
+    "preco": "R$6.199,00",
+    "precoOriginal": "R$7.748,75",
     "desconto": 20,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pw-mor3rtrrv668e3",
-    "link": "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1001075556%2F49411263713&affiliate_id=18399060754&sub_id=int3ch"
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-820mv-mnuxxo5l9lvkcb",
+    "link": "https://s.shopee.com.br/6VQM0dGt35"
   },
   {
-    "id": "42011026029",
-    "titulo": "Lenovo LE302 Fones De Ouvido Bluetooth IPX5 À Prova D'água HIFI Qualidade De Som Confortável Durante O Exercício",
-    "preco": "R$69,90",
-    "precoOriginal": "R$100,00",
-    "desconto": 30,
-    "imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-md1obrgkuj5569",
-    "link": "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1025889138%2F42011026029&affiliate_id=18399060754&sub_id=int3ch"
+    "id": "23999182168",
+    "titulo": "Placa de Video XFX Radeon RX 9070 XT Swift White Trip Fan Gaming Edt 16GB GDDR6 256-bit RX-97TSWF3W9",
+    "preco": "R$8.705,87",
+    "precoOriginal": "R$10.364,13",
+    "desconto": 16,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82262-mhi4bnrvxs7c1e",
+    "link": "https://s.shopee.com.br/8poGmvPBuE"
+  },
+  {
+    "id": "58254556564",
+    "titulo": "Placa de Video Asus GeForce RTX 5060 Ti Prime OC Edition, 16GB, GDDR7, 128-bit, PRIME-RTX5060TI-O16G",
+    "preco": "R$7.294,11",
+    "precoOriginal": "R$8.788,08",
+    "desconto": 17,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zv-mk9tdyndxcsna8",
+    "link": "https://s.shopee.com.br/8fUqac8dei"
+  },
+  {
+    "id": "55402147577",
+    "titulo": "Monitor LG UltraFine™ - Tela UHD 4K 32\" HDR10 DCI-P3 90% Dynamic Action Sync – 32UR500K-B.AWZM",
+    "preco": "R$1.479,90",
+    "precoOriginal": "R$2.312,34",
+    "desconto": 36,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhj5co3uyqdea7",
+    "link": "https://s.shopee.com.br/2BHMqhJJ9a"
+  },
+  {
+    "id": "40511086874",
+    "titulo": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo",
+    "preco": "R$699,00",
+    "precoOriginal": "R$1.270,91",
+    "desconto": 45,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcv7v7g8desy6b",
+    "link": "https://s.shopee.com.br/qlzGEBaYn"
+  },
+  {
+    "id": "54463932042",
+    "titulo": "Monitor LG UltraWide™ 29\" IPS Full HD 100Hz HDR10",
+    "preco": "R$999,90",
+    "precoOriginal": "R$1.666,50",
+    "desconto": 40,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mqm3m2p19h4y11",
+    "link": "https://s.shopee.com.br/W98rdPeXI"
+  },
+  {
+    "id": "22294768338",
+    "titulo": "Placa de Video XFX Radeon RX 9060 XT Swift Triple Fan OC, 16GB, GDDR6, 128-bit, RX-96TS316B7",
+    "preco": "R$5.482,34",
+    "precoOriginal": "R$6.685,78",
+    "desconto": 18,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-822zi-mi1xgj1z32ti46",
+    "link": "https://s.shopee.com.br/7pvjb5Szvs"
+  },
+  {
+    "id": "58218836342",
+    "titulo": "Processador Amd Ryzen 7 5700x Oem Sem Cooler",
+    "preco": "R$1.299,90",
+    "precoOriginal": "R$1.999,85",
+    "desconto": 35,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtv3th9psf0n77",
+    "link": "https://s.shopee.com.br/3LTKEp24UW"
+  },
+  {
+    "id": "55363931627",
+    "titulo": "Monitor Gamer LG UltraGear™ Curvo 34\" QuadHD 2K UltraWide 160Hz HDR10",
+    "preco": "R$2.099,00",
+    "precoOriginal": "R$2.915,28",
+    "desconto": 28,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mqm3m2p0y8le24",
+    "link": "https://s.shopee.com.br/4fyhpI9n4p"
+  },
+  {
+    "id": "47668861065",
+    "titulo": "Monitor LG UltraFine 27\" 4K UHD IPS - 27U711B",
+    "preco": "R$1.262,90",
+    "precoOriginal": "R$1.913,48",
+    "desconto": 34,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mtzx74n29v5s66",
+    "link": "https://s.shopee.com.br/3B9u2XFV7Y"
+  },
+  {
+    "id": "23298525969",
+    "titulo": "Placa Mae Gigabyte B550M Aorus Elite AX, DDR4, Socket AMD AM4, M-ATX, Chipset AMD B550, B550M-AORUS-ELITE-AX",
+    "preco": "R$1.453,90",
+    "precoOriginal": "R$2.138,09",
+    "desconto": 32,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rat3-ma4eav13e3szc4",
+    "link": "https://s.shopee.com.br/7pvjb66ay7"
+  },
+  {
+    "id": "52953470536",
+    "titulo": "Processador AMD Ryzen 7 5700, 3.7 GHz (4.6GHz Max Turbo), Cache 4MB, 8 Núcleos, 16 Threads, AM4",
+    "preco": "R$1.028,99",
+    "precoOriginal": "R$1.607,80",
+    "desconto": 36,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zug-mikcmoifbbwic3",
+    "link": "https://s.shopee.com.br/BWIT0E7ub"
+  },
+  {
+    "id": "23599023537",
+    "titulo": "Placa Mae MSI A520M-A PRO, DDR4, Socket AM4, M-ATX, Chipset AMD A520, A520M-A-PRO",
+    "preco": "R$531,90",
+    "precoOriginal": "R$967,09",
+    "desconto": 45,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-22090-5jckijnzfyhvd7",
+    "link": "https://s.shopee.com.br/6VQM0ouVdx"
   }
 ]
