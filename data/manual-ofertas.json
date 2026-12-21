@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "TP-Link Deco X50(2-pack) Roteador Mesh Wifi6 AX3000 Cobre até 420m²",
+    "preco": "R$605,20",
+    "link": "https://meli.la/1eCak9a",
+    "precoOriginal": "R$949,90",
+    "desconto": 36,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_832460-MLA99419181908_112025-F.jpg"
+  },
+  {
     "titulo": "Notebook Lenovo Ideapad Slim 3 Intel Core 3 8gb 256gb W11 Luna Grey",
     "preco": "R$2.979,00",
     "link": "https://meli.la/2dTVHZN",
@@ -282,13 +290,5 @@
     "precoOriginal": "R$781,95",
     "desconto": 31,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_795491-MLA99501138062_112025-F.jpg"
-  },
-  {
-    "titulo": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
-    "preco": "R$507,30",
-    "link": "https://meli.la/27DezEQ",
-    "precoOriginal": "R$899,00",
-    "desconto": 44,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_652104-MLA96195278152_102025-F.jpg"
   }
 ]
