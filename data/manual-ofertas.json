@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "SSD Kingston NV3 1TB M.2 2280 PCIe 4.0 NVMe 6000 MB/s",
+    "preco": "R$1.044,00",
+    "link": "https://meli.la/17qDaBG",
+    "precoOriginal": "R$1.109,00",
+    "desconto": 6,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-F.jpg"
+  },
+  {
     "titulo": "Memória Ram DDR4 16gb 3200mhz (1x16gb) Kingston Fury Beast Cor Preta",
     "preco": "R$1.021,00",
     "link": "https://meli.la/2evQqDy",
@@ -286,13 +294,5 @@
     "preco": "R$4.284,00",
     "link": "https://meli.la/1qptEro",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_882099-MLA115349506785_072026-F.jpg"
-  },
-  {
-    "titulo": "Placa-mãe Am4 Msi B550m A Pro Msi",
-    "preco": "R$553,66",
-    "link": "https://meli.la/198w6pc",
-    "precoOriginal": "R$873,64",
-    "desconto": 37,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_752599-MLA100010456343_122025-F.jpg"
   }
 ]
