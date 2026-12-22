@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB",
+    "preco": "R$735,91",
+    "link": "https://meli.la/15usb2W",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-F.jpg"
+  },
+  {
     "titulo": "SSD Kingston NV3 1TB M.2 2280 PCIe 4.0 NVMe 6000 MB/s",
     "preco": "R$1.044,00",
     "link": "https://meli.la/17qDaBG",
@@ -288,11 +294,5 @@
     "preco": "R$163,12",
     "link": "https://meli.la/1ueht8L",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_601364-MLA99387772682_112025-F.jpg"
-  },
-  {
-    "titulo": "Bambu Lab Impressora 3d A1 Combo Com Ams cor Branco",
-    "preco": "R$4.284,00",
-    "link": "https://meli.la/1qptEro",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_882099-MLA115349506785_072026-F.jpg"
   }
 ]
