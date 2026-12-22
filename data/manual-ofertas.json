@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Placa de Vídeo PowerColor RX 9060 XT Reaper 16 GB GDDR6",
+    "preco": "R$4.799,00",
+    "link": "https://meli.la/2AG4Apa",
+    "precoOriginal": "R$6.758,00",
+    "desconto": 29,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_945424-MLA86954553079_062025-F.jpg"
+  },
+  {
     "titulo": "Mouse Sem Fio Logitech Mx Master 3s Edition Bluetooth - Grafite",
     "preco": "R$436,86",
     "link": "https://meli.la/1TTBjwV",
@@ -286,11 +294,5 @@
     "precoOriginal": "R$1.096,00",
     "desconto": 29,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-F.jpg"
-  },
-  {
-    "titulo": "Teclado Gamer Attack Shark R85 He 75% 8khz Magnético Rt Rgb Lunar Português Brasil",
-    "preco": "R$375,15",
-    "link": "https://meli.la/1JysNBS",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_961576-MLB119203386476_112026-F.jpg"
   }
 ]
