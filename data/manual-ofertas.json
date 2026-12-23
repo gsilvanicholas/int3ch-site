@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Notebook Acer Aspire 5 15.6 Fhd I5-12450h 256gb Ssd 8gb Cor Cinza",
+    "preco": "R$3.399,00",
+    "link": "https://meli.la/1ZirujA",
+    "precoOriginal": "R$4.999,00",
+    "desconto": 32,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_867542-MLA99527267704_122025-F.jpg"
+  },
+  {
     "titulo": "Monitor LED 19\" ViewPro Resolução 1440x900 HDMI VGA VESA Preto",
     "preco": "R$209,90",
     "link": "https://meli.la/1teMM4E",
@@ -282,11 +290,5 @@
     "precoOriginal": "R$2.515,00",
     "desconto": 23,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_714205-MLA120725726433_112026-F.jpg"
-  },
-  {
-    "titulo": "Impressora 3D Bambu Lab A1 Mini Alta Velocidade - A1M",
-    "preco": "R$2.130,00",
-    "link": "https://meli.la/1WR1dfc",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_645826-MLA100055769831_122025-F.jpg"
   }
 ]
