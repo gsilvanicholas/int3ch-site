@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Teclado Mecânico Gamer 60% Rgb PRETO Switch Vermelho",
+    "preco": "R$115,00",
+    "link": "https://meli.la/2nnPTr1",
+    "precoOriginal": "R$179,90",
+    "desconto": 36,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_944165-MLA120535588047_102026-F.jpg"
+  },
+  {
     "titulo": "Teclado Gamer Basike Mecânico 75% 82 Teclas ABNT2- Tri-Mode Bluetooth/Wireless/USB, RGB Anti-Ghosting Teclado para Notebook e PC",
     "preco": "R$275,99",
     "link": "https://meli.la/2NFwXQ1",
@@ -284,11 +292,5 @@
     "precoOriginal": "R$799,00",
     "desconto": 32,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_967033-MLB121427754550_122026-F.jpg"
-  },
-  {
-    "titulo": "Impressora 3d Creality 3d Ender-3 V3 Se",
-    "preco": "R$1.599,00",
-    "link": "https://meli.la/212jxwg",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_625693-MLA99485821354_112025-F.jpg"
   }
 ]
