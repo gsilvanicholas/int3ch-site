@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Roteador Deco BE22 Mesh Wi-fi 7 Dual Band Be3600 Com 3 Unidades TP-Link",
+    "preco": "R$1.320,00",
+    "link": "https://meli.la/1URSQYA",
+    "precoOriginal": "R$2.387,00",
+    "desconto": 45,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_805067-MLA93924267974_102025-F.jpg"
+  },
+  {
     "titulo": "Water Cooler Duex Orb Display 240mm Argb Preto Dxwc240orb Preto",
     "preco": "R$238,99",
     "link": "https://meli.la/2iVH4NN",
@@ -282,13 +290,5 @@
     "precoOriginal": "R$7.999,00",
     "desconto": 29,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_925980-MLA118254320859_092026-F.jpg"
-  },
-  {
-    "titulo": "Roteador Deco BE22 Mesh Wi-fi 7 Dual Band Be3600 Com 3 Unidades TP-Link",
-    "preco": "R$1.315,00",
-    "link": "https://meli.la/1URSQYA",
-    "precoOriginal": "R$2.387,00",
-    "desconto": 45,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_805067-MLA93924267974_102025-F.jpg"
   }
 ]
