@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Monitor Portátil Novante de 14\" Full HD IPS com USB-C e HDMI para Notebook",
+    "preco": "R$323,10",
+    "link": "https://meli.la/1AR6Ew8",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_676102-MLA116471708490_092026-F.jpg"
+  },
+  {
     "titulo": "Monitor LG UltraFine - Tela IPS de 27” 4K UHD , HDR10 & DCI-P3 90% , 60Hz, 5ms (GtG), Super Resolution+, HDMI, DisplayPort, Preto - 27U711B",
     "preco": "R$1.161,00",
     "link": "https://meli.la/2VKheGT",
@@ -286,13 +292,5 @@
     "preco": "R$3.449,00",
     "link": "https://meli.la/15jdNer",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_602331-MLA119071761800_112026-F.jpg"
-  },
-  {
-    "titulo": "Impressora 3d Bambu Lab A1 Mini Combo - A1MC",
-    "preco": "R$2.903,00",
-    "link": "https://meli.la/2ZALE37",
-    "precoOriginal": "R$3.899,00",
-    "desconto": 26,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_772446-MLA116431904603_082026-F.jpg"
   }
 ]
