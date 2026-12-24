@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Notebook ASUS Vivobook 15, AMD Ryzen 7 5825U, 16GB RAM, 512GB SSD, Linux KeepOS, Tela 15,6\" FHD, Cool Silver - M1502YA-NJ612",
+    "preco": "R$3.955,00",
+    "link": "https://meli.la/1xupChB",
+    "precoOriginal": "R$4.999,00",
+    "desconto": 21,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_601440-MLA100034623519_122025-F.jpg"
+  },
+  {
     "titulo": "Lançamento Roteador Starlink Mini Original Fonte Wi-fi 6",
     "preco": "R$182,40",
     "link": "https://meli.la/1uZbRL2",
@@ -280,13 +288,5 @@
     "preco": "R$203,32",
     "link": "https://meli.la/1uZbRL2",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_694989-MLB101298168846_122025-F.jpg"
-  },
-  {
-    "titulo": "Notebook Acer Aspire Go 15 Cinza com Processador Intel Core i5 13ª Geração 16GB de Memória RAM DDR5 Armazenamento 512GB SSD Tela 15.6\" Full HD Conexão Wi-Fi 6 Linux AG15-71P-5405",
-    "preco": "R$3.959,00",
-    "link": "https://meli.la/2o8juon",
-    "precoOriginal": "R$5.999,00",
-    "desconto": 34,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_702840-MLA99396320340_112025-F.jpg"
   }
 ]
