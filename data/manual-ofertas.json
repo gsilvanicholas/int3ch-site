@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Monitor LG UltraWide - Tela IPS de 29\", 21:9, HDR10, sRGB 99%, 100Hz, Preto- 29WQ500B",
+    "preco": "R$919,08",
+    "link": "https://meli.la/1mDh4Zz",
+    "precoOriginal": "R$1.549,00",
+    "desconto": 41,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_863773-MLA96861169915_102025-F.jpg"
+  },
+  {
     "titulo": "LG UltraGear Monitor Gamer 25\" IPS 200Hz, 1ms (GtG), Full HD (1920x1080), HDR10, NVIDIA G-SYNC AMD, FreeSync Premium, sRGB 99%, Preto - 25G523B",
     "preco": "R$799,90",
     "link": "https://meli.la/1hTuyDf",
@@ -280,13 +288,5 @@
     "precoOriginal": "R$422,00",
     "desconto": 27,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_908396-MLA106687644422_022026-F.jpg"
-  },
-  {
-    "titulo": "Notebook ASUS Vivobook 15, AMD Ryzen 7 5825U, 16GB RAM, 512GB SSD, Linux KeepOS, Tela 15,6\" FHD, Cool Silver - M1502YA-NJ612",
-    "preco": "R$3.955,00",
-    "link": "https://meli.la/1xupChB",
-    "precoOriginal": "R$4.999,00",
-    "desconto": 21,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_601440-MLA100034623519_122025-F.jpg"
   }
 ]
