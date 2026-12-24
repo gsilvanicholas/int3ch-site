@@ -32,6 +32,7 @@ const POSTS_BLOG = [
   'm2-vs-sata-ssd',
   'mini-pc-gamer-vale-a-pena',
   '8gb-vram-suficiente-2026',
+  '1x16gb-ou-2x8gb-dual-channel',
 ];
 
 // Noticias tambem sao SSR (mesmo motivo do blog) - mesma lista manual.
@@ -45,6 +46,7 @@ const NOTICIAS = [
   'pichau-arena-2026-joinville',
   'pimax-spation-mini-pc-steamos',
   'sapphire-alerta-preco-radeon-rx-9000',
+  'asus-rog-monitores-oled-ces-2027',
 ];
 
 // Guias (funis) tambem sao SSR - mesma lista manual. Atualizar ao adicionar
