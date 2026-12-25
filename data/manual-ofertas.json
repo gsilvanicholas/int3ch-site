@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Fonte MSI MAG A650GN II 650W 80 Plus Gold ATX 3.1",
+    "preco": "R$383,99",
+    "link": "https://meli.la/1EeDjFC",
+    "precoOriginal": "R$499,00",
+    "desconto": 23,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_696988-MLA109968756871_042026-F.jpg"
+  },
+  {
     "titulo": "Lançamento Roteador Starlink Mini Original Fonte Wi-fi 6",
     "preco": "R$182,40",
     "link": "https://meli.la/1uZbRL2",
@@ -284,13 +292,5 @@
     "precoOriginal": "R$449,90",
     "desconto": 19,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_687399-MLA107906656863_032026-F.jpg"
-  },
-  {
-    "titulo": "TP-Link Deco X50(2-pack) Roteador Mesh Wifi6 AX3000 Cobre até 420m²",
-    "preco": "R$605,20",
-    "link": "https://meli.la/1eCak9a",
-    "precoOriginal": "R$949,90",
-    "desconto": 36,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_832460-MLA99419181908_112025-F.jpg"
   }
 ]
