@@ -33,6 +33,7 @@ const POSTS_BLOG = [
   'mini-pc-gamer-vale-a-pena',
   '8gb-vram-suficiente-2026',
   '1x16gb-ou-2x8gb-dual-channel',
+  'teclado-hall-effect-magnetico-vale-a-pena',
 ];
 
 // Noticias tambem sao SSR (mesmo motivo do blog) - mesma lista manual.
