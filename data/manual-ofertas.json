@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Notebook ASUS Vivobook Go 15 E1504FA-NJ836W AMD Ryzen 5 7520U 2,8 GHz 8GB 512GB SSD Windows 11 Home 15,6\" Full Hd Preto",
+    "preco": "R$3.199,00",
+    "link": "https://meli.la/18Jm3hZ",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_993199-MLA99451678190_112025-F.jpg"
+  },
+  {
     "titulo": "Smart TV 4K 55\" LG NANO UHD AI NU850 2026 Processador α7 Ger9 HDR10 Xbox Bluetooth Wi-Fi AI Search Google Gemini webOS 26 - 55NU850BPSA",
     "preco": "R$2.679,00",
     "link": "https://meli.la/2icmgJn",
@@ -282,13 +288,5 @@
     "precoOriginal": "R$1.109,00",
     "desconto": 6,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-F.jpg"
-  },
-  {
-    "titulo": "Memória Ram DDR4 16gb 3200mhz (1x16gb) Kingston Fury Beast Cor Preta",
-    "preco": "R$1.021,00",
-    "link": "https://meli.la/2evQqDy",
-    "precoOriginal": "R$1.399,00",
-    "desconto": 27,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_980958-MLA99558099424_122025-F.jpg"
   }
 ]
