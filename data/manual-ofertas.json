@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Gabinete Gamer Aquario Mancer Cv100, Mid-tower, Lat De Vidro Preto",
+    "preco": "R$237,49",
+    "link": "https://meli.la/2XseWyT",
+    "precoOriginal": "R$395,28",
+    "desconto": 40,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_981096-MLA106591710934_022026-F.jpg"
+  },
+  {
     "titulo": "Notebook ASUS Vivobook Go 15 E1504FA-NJ836W AMD Ryzen 5 7520U 2,8 GHz 8GB 512GB SSD Windows 11 Home 15,6\" Full Hd Preto",
     "preco": "R$3.199,00",
     "link": "https://meli.la/18Jm3hZ",
@@ -280,13 +288,5 @@
     "precoOriginal": "R$229,90",
     "desconto": 25,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_688992-MLA96115225319_102025-F.jpg"
-  },
-  {
-    "titulo": "SSD Kingston NV3 1TB M.2 2280 PCIe 4.0 NVMe 6000 MB/s",
-    "preco": "R$1.044,00",
-    "link": "https://meli.la/17qDaBG",
-    "precoOriginal": "R$1.109,00",
-    "desconto": 6,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-F.jpg"
   }
 ]
