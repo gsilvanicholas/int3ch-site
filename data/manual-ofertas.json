@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Tablet VAIO TL10 4GB RAM 64GB SSD 4G Teclado Magnético, Android 13, Câmera Traseira 8MP, Bateria De 7000mAH, Tela 10.4\" 2K, Wifi Dual Band - Preto",
+    "preco": "R$1.089,00",
+    "link": "https://meli.la/11gvRdU",
+    "precoOriginal": "R$1.631,00",
+    "desconto": 33,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_631761-MLA120433344516_112026-F.jpg"
+  },
+  {
     "titulo": "Notebook Samsung Galaxy Book Go, Windows 11 Home, Snapdragon® 7c, 4gb, 128gb Ufs, 14'' Full Hd Led, 1.38kg Com Copilot Integrado",
     "preco": "R$2.424,00",
     "link": "https://meli.la/1jfZ3SD",
@@ -288,13 +296,5 @@
     "preco": "R$149,00",
     "link": "https://meli.la/2eCieKs",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_730568-MLA99983575997_112025-F.jpg"
-  },
-  {
-    "titulo": "Teclado Mecânico Gamer 60% Rgb PRETO Switch Vermelho",
-    "preco": "R$115,00",
-    "link": "https://meli.la/2nnPTr1",
-    "precoOriginal": "R$179,90",
-    "desconto": 36,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_944165-MLA120535588047_102026-F.jpg"
   }
 ]
