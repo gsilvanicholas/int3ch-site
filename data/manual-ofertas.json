@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Notebook Samsung Galaxy Book Go, Windows 11 Home, Snapdragon® 7c, 4gb, 128gb Ufs, 14'' Full Hd Led, 1.38kg Com Copilot Integrado",
+    "preco": "R$2.424,00",
+    "link": "https://meli.la/1jfZ3SD",
+    "precoOriginal": "R$3.099,00",
+    "desconto": 22,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_600475-MLA113038325206_072026-F.jpg"
+  },
+  {
     "titulo": "Impressora 3D Bambu Lab A1 Combo AMS Lite Bivolt",
     "preco": "R$4.049,00",
     "link": "https://meli.la/32NHodL",
@@ -288,13 +296,5 @@
     "precoOriginal": "R$179,90",
     "desconto": 36,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_944165-MLA120535588047_102026-F.jpg"
-  },
-  {
-    "titulo": "Teclado Gamer Basike Mecânico 75% 82 Teclas ABNT2- Tri-Mode Bluetooth/Wireless/USB, RGB Anti-Ghosting Teclado para Notebook e PC",
-    "preco": "R$275,99",
-    "link": "https://meli.la/2NFwXQ1",
-    "precoOriginal": "R$499,98",
-    "desconto": 45,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_966511-MLA115053439315_072026-F.jpg"
   }
 ]
