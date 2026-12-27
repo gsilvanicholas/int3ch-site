@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Tablet Samsung Galaxy Tab S10 FE 5G 128GB 8GB RAM 10,9 S Pen",
+    "preco": "R$2.960,00",
+    "link": "https://meli.la/2LvwuMK",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_927031-MLA83864289810_042025-F.jpg"
+  },
+  {
     "titulo": "Roteador Huawei AX2S WiFi 6 Mesh+ Banda Dupla AX1500 com Controle Parental e 4 Antenas Externas",
     "preco": "R$169,00",
     "link": "https://meli.la/1Djx8nj",
@@ -290,11 +296,5 @@
     "precoOriginal": "R$4.999,00",
     "desconto": 32,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_867542-MLA99527267704_122025-F.jpg"
-  },
-  {
-    "titulo": "Monitor LED 19\" ViewPro Resolução 1440x900 HDMI VGA VESA Preto",
-    "preco": "R$209,90",
-    "link": "https://meli.la/1teMM4E",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_774002-MLA99575745486_122025-F.jpg"
   }
 ]
