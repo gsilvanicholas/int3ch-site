@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Processador AMD Ryzen 5 5500 Boxed 100-100000457BOX AM4 Zen 3 6 Núcleos 12 Threads 3,6GHz Boost 4,2GHz Cache 19MB TDP 65W DDR4 3200 MT/s PCIe 3.0 Desbloqueado Cooler Wraith Stealth Sem Vídeo Integrado",
+    "preco": "R$699,00",
+    "link": "https://meli.la/1eggmND",
+    "precoOriginal": "R$763,89",
+    "desconto": 8,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_956174-MLA122186941244_122026-F.jpg"
+  },
+  {
     "titulo": "Tablet VAIO TL10 4GB RAM 64GB SSD 4G Teclado Magnético, Android 13, Câmera Traseira 8MP, Bateria De 7000mAH, Tela 10.4\" 2K, Wifi Dual Band - Preto",
     "preco": "R$1.089,00",
     "link": "https://meli.la/11gvRdU",
@@ -290,11 +298,5 @@
     "preco": "R$154,51",
     "link": "https://meli.la/1egzsTg",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_802531-MLA96878535885_102025-F.jpg"
-  },
-  {
-    "titulo": "Fone De Ouvido Soundcore by Anker P20i Graves Poderosos e Impactantes Bluetooth 5.3 30H de Reprodução Resistência à Água 2 Mics IA para Chamadas Claras Personalização de Som via App Cor Preto",
-    "preco": "R$149,00",
-    "link": "https://meli.la/2eCieKs",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_730568-MLA99983575997_112025-F.jpg"
   }
 ]
