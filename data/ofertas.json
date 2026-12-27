@@ -1,12 +1,66 @@
 [
   {
+    "id": "23598636874",
+    "titulo": "Placa de Video Gigabyte GeForce RTX 5070 Gaming OC, 12GB, GDDR7, 192-bit, GV-N5070GAMING-OC-12GD",
+    "preco": "R$8.473,90",
+    "precoOriginal": "R$16.295,96",
+    "desconto": 48,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ravo-mawso960x74z0f",
+    "link": "https://s.shopee.com.br/Lpu6fILHp"
+  },
+  {
+    "id": "58215218974",
+    "titulo": "Placa de Video GeForce NVIDIA PALIT RTX5080 16GB INFINITY 3 OC 3X - 256 BITS - HDMI/3X DP - NE75080U19T2-GB2035S",
+    "preco": "R$15.155,90",
+    "precoOriginal": "R$23.681,09",
+    "desconto": 36,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258w-mr8x23zt0ykh3a",
+    "link": "https://s.shopee.com.br/3BA5Ts7YXc"
+  },
+  {
+    "id": "48118879736",
+    "titulo": "Placa de Vídeo MSI GeForce RTX 5080 INSPIRE 3X BLACK OC 16GB GDDR7 PCIe 5.0 DLSS4 Ray Tracing 912-V531-686",
+    "preco": "R$15.958,90",
+    "precoOriginal": "R$19.702,35",
+    "desconto": 19,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825au-mu124vdu6u4id5",
+    "link": "https://s.shopee.com.br/BWTuMIyco"
+  },
+  {
+    "id": "53708958737",
+    "titulo": "Placa de Vídeo NVIDIA GeForce INNO3D RTX5070 12GB TWIN X2  GDDR7  N50702-12D7-195064N",
+    "preco": "R$7.979,90",
+    "precoOriginal": "R$10.639,87",
+    "desconto": 25,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zv2-mn4mnzlzao769a",
+    "link": "https://s.shopee.com.br/1BP16CFAau"
+  },
+  {
+    "id": "49856823630",
+    "titulo": "Monitor LG UltraGear™ OLED 27GX704A-B 27\" QHD 0.03ms (GtG) 240Hz NVIDIA G-SYNC AMD FreeSync Premium Pro Vesa Cle",
+    "preco": "R$3.726,00",
+    "precoOriginal": "R$5.645,45",
+    "desconto": 34,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mlgg1t7kw5j8ee",
+    "link": "https://s.shopee.com.br/5frQSWAACE"
+  },
+  {
+    "id": "58219585064",
+    "titulo": "Placa de Video Gigabyte GeForce RTX 3060 Windforce OC, 12GB, GDDR6, 192-bit, GV-N3060WF2OC-12GD-REV2.0",
+    "preco": "R$3.411,75",
+    "precoOriginal": "R$5.248,85",
+    "desconto": 35,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-mttktejtx05ff5",
+    "link": "https://s.shopee.com.br/3LTVgB6vCd"
+  },
+  {
     "id": "58204977875",
     "titulo": "Smart Tv Monitor 43'' Samsung Fhd LS43F6000FGXZD Tizen - Preto",
     "preco": "R$1.697,90",
     "precoOriginal": "R$2.978,77",
     "desconto": 43,
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mv3hwxo5hgqo12",
-    "link": "https://s.shopee.com.br/1W1mYVyh7M"
+    "link": "https://s.shopee.com.br/3BA5TuxXqb"
   },
   {
     "id": "23994510182",
@@ -15,16 +69,124 @@
     "precoOriginal": "R$7.998,00",
     "desconto": 50,
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-msm5qplkxlokac",
-    "link": "https://s.shopee.com.br/8fUx5lrOGu"
+    "link": "https://s.shopee.com.br/6Anh3WwYYK"
   },
   {
-    "id": "23599023537",
-    "titulo": "Placa Mae MSI A520M-A PRO, DDR4, Socket AM4, M-ATX, Chipset AMD A520, A520M-A-PRO",
-    "preco": "R$531,90",
-    "precoOriginal": "R$967,09",
+    "id": "58200136095",
+    "titulo": "Placa Mãe MSI B550M-A PRO, Chipset B550, AMD AM4, mATX, DDR4",
+    "preco": "R$704,99",
+    "precoOriginal": "R$1.409,98",
+    "desconto": 50,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259v-mgf72njilvdae1",
+    "link": "https://s.shopee.com.br/5qAqen5ndd"
+  },
+  {
+    "id": "22899169013",
+    "titulo": "Placa Mãe Gigabyte B550M AORUS Elite, Chipset B550, AMD AM4, mATX, DDR4",
+    "preco": "R$914,99",
+    "precoOriginal": "R$1.605,25",
+    "desconto": 43,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f9-mgw6zose2v4d79",
+    "link": "https://s.shopee.com.br/5LEa3s7heY"
+  },
+  {
+    "id": "58254556564",
+    "titulo": "Placa de Video Asus GeForce RTX 5060 Ti Prime OC Edition, 16GB, GDDR7, 128-bit, PRIME-RTX5060TI-O16G",
+    "preco": "R$7.411,75",
+    "precoOriginal": "R$8.823,51",
+    "desconto": 16,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zv-mk9tdyndxcsna8",
+    "link": "https://s.shopee.com.br/1qehtQCdFE"
+  },
+  {
+    "id": "40511086874",
+    "titulo": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo",
+    "preco": "R$699,00",
+    "precoOriginal": "R$1.270,91",
     "desconto": 45,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-22090-5jckijnzfyhvd7",
-    "link": "https://s.shopee.com.br/907ni1dsaC"
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcv7v7g8desy6b",
+    "link": "https://s.shopee.com.br/8KsBdNegR2"
+  },
+  {
+    "id": "58218836342",
+    "titulo": "Processador Amd Ryzen 7 5700x Oem Sem Cooler",
+    "preco": "R$1.299,90",
+    "precoOriginal": "R$1.999,85",
+    "desconto": 35,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtv3th9psf0n77",
+    "link": "https://s.shopee.com.br/5frQSTopqm"
+  },
+  {
+    "id": "22494188044",
+    "titulo": "Placa de Video Asus GeForce RTX 5060 Ti Dual OC, 8GB, GDDR7, 128-bit, DUAL-RTX5060TI-O8G",
+    "preco": "R$4.823,52",
+    "precoOriginal": "R$5.954,96",
+    "desconto": 19,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra31-mbh5dw4zmq6yc6",
+    "link": "https://s.shopee.com.br/115attFnvt"
+  },
+  {
+    "id": "23298525969",
+    "titulo": "Placa Mae Gigabyte B550M Aorus Elite AX, DDR4, Socket AMD AM4, M-ATX, Chipset AMD B550, B550M-AORUS-ELITE-AX",
+    "preco": "R$1.453,90",
+    "precoOriginal": "R$2.138,09",
+    "desconto": 32,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rat3-ma4eav13e3szc4",
+    "link": "https://s.shopee.com.br/8poSEIuNYR"
+  },
+  {
+    "id": "47668861065",
+    "titulo": "Monitor LG UltraFine 27\" 4K UHD IPS - 27U711B",
+    "preco": "R$1.309,00",
+    "precoOriginal": "R$1.925,00",
+    "desconto": 32,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mtzx74n29v5s66",
+    "link": "https://s.shopee.com.br/6L77Fk7cqI"
+  },
+  {
+    "id": "55363931627",
+    "titulo": "Monitor Gamer LG UltraGear™ Curvo 34\" QuadHD 2K UltraWide 160Hz HDR10",
+    "preco": "R$2.199,00",
+    "precoOriginal": "R$2.932,00",
+    "desconto": 25,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mqm3m2p0y8le24",
+    "link": "https://s.shopee.com.br/6Anh3R8GBF"
+  },
+  {
+    "id": "43480610762",
+    "titulo": "Placa de Vídeo Asus GeForce RTX 5060 Ti OC Dual , 16GB, GDDR7, 128-bit, DUAL-RTX5060TI-O16G",
+    "preco": "R$6.799,00",
+    "precoOriginal": "R$7.726,14",
+    "desconto": 12,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-820mv-mnuxxo5l9lvkcb",
+    "link": "https://s.shopee.com.br/9V491VjRgU"
+  },
+  {
+    "id": "55402147577",
+    "titulo": "Monitor LG UltraFine™ - Tela UHD 4K 32\" HDR10 DCI-P3 90% Dynamic Action Sync – 32UR500K-B.AWZM",
+    "preco": "R$1.699,00",
+    "precoOriginal": "R$2.295,95",
+    "desconto": 26,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhj5co3uyqdea7",
+    "link": "https://s.shopee.com.br/8poSEKy6m1"
+  },
+  {
+    "id": "58250631404",
+    "titulo": "Placa Mãe AsRock B550M Phantom Gaming 4, Chipset B550, AMD AM4, MATX, DDR4",
+    "preco": "R$854,99",
+    "precoOriginal": "R$1.295,44",
+    "desconto": 34,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821d0-mh26c06yummndf",
+    "link": "https://s.shopee.com.br/7pvv2SyBa5"
+  },
+  {
+    "id": "23998121782",
+    "titulo": "Placa Mae Gigabyte B550M Aorus Elite DDR4 Socket AM4 Chipset AMD B550",
+    "preco": "R$1.123,90",
+    "precoOriginal": "R$1.605,57",
+    "desconto": 30,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra0s-m54blnnfeaqm99",
+    "link": "https://s.shopee.com.br/6fjxeK2cww"
   },
   {
     "id": "55506694331",
@@ -33,7 +195,16 @@
     "precoOriginal": "R$2.216,97",
     "desconto": 24,
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mldy8de10umf98",
-    "link": "https://s.shopee.com.br/1qecx7xQRS"
+    "link": "https://s.shopee.com.br/2qXF5IyoWZ"
+  },
+  {
+    "id": "22694829622",
+    "titulo": "Placa de Vídeo Asus GeForce Dual RTX 5060 OC Advanced Edition, 8GB, GDDR7, 128-bit, DUAL-RTX5060-O8G-A",
+    "preco": "R$4.199,00",
+    "precoOriginal": "R$4.882,56",
+    "desconto": 14,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mv0z70ncwa9t77",
+    "link": "https://s.shopee.com.br/2BHYI2BMZG"
   },
   {
     "id": "22794814687",
@@ -42,177 +213,6 @@
     "precoOriginal": "R$2.559,65",
     "desconto": 43,
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mnnzr6xuxjpefa",
-    "link": "https://s.shopee.com.br/1qecxDHP8Z"
-  },
-  {
-    "id": "58221427277",
-    "titulo": "Placa Mãe Biostar A520MHP 2.0, Chipset A520, AMD AM4, MATX, DDR4",
-    "preco": "R$424,99",
-    "precoOriginal": "R$674,59",
-    "desconto": 37,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258n-murrxcfcb0n9b5",
-    "link": "https://s.shopee.com.br/LptqBdG2Y"
-  },
-  {
-    "id": "26445970782",
-    "titulo": "Monitor Gamer Samsung 27'' FHD 120Hz 5ms HDMI - LS27F320GALM",
-    "preco": "R$729,90",
-    "precoOriginal": "R$999,86",
-    "desconto": 27,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ae-mtpchbktnxu251",
-    "link": "https://s.shopee.com.br/4qIEWdm0MC"
-  },
-  {
-    "id": "21499903362",
-    "titulo": "KIT UPGRADE AMD RYZEN 7 5700G + 16GB DDR4 3200MHz + PLACA MÃE A520 AM4",
-    "preco": "R$3.468,00",
-    "precoOriginal": "R$3.896,63",
-    "desconto": 11,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mqfasdnq2z2be3",
-    "link": "https://s.shopee.com.br/8poNVieVvD"
-  },
-  {
-    "id": "58258354148",
-    "titulo": "Monitor Samsung 32 Polegadas Essential S3 Full HD 75Hz FreeSync HDMI DP Preto",
-    "preco": "R$1.019,99",
-    "precoOriginal": "R$1.307,68",
-    "desconto": 22,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-81ztt-mmrrss3hexvoa0",
-    "link": "https://s.shopee.com.br/50beiwlN1H"
-  },
-  {
-    "id": "53818520554",
-    "titulo": "Impressora 3D Creality Hi Combo 500mms Nivelamento Automátic",
-    "preco": "R$3.599,90",
-    "precoOriginal": "R$4.799,87",
-    "desconto": 25,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258u-mtp7zrvjulmsfd",
-    "link": "https://s.shopee.com.br/907nUNq7b0"
-  },
-  {
-    "id": "22098741523",
-    "titulo": "Fonte Corsair RM650e, 650W, Full-Modular, ATX 3.1, PCIe 5.1, Cybenetics Gold, Preto, CP-9020302-BR",
-    "preco": "R$746,90",
-    "precoOriginal": "R$1.358,00",
-    "desconto": 45,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvj-mc7yogd50r5d5e",
-    "link": "https://s.shopee.com.br/3Vmt1SV9ZB"
-  },
-  {
-    "id": "22198561709",
-    "titulo": "Placa Mae Asus TUF Gaming, DDR4, Socket AMD AM4, M-ATX, Chipset AMD A520, TUF-GAMING-A520M-PLUS-II",
-    "preco": "R$833,90",
-    "precoOriginal": "R$1.082,99",
-    "desconto": 23,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rasd-ma8xantu2a1z1a",
-    "link": "https://s.shopee.com.br/8VBX76fmb3"
-  },
-  {
-    "id": "23899646280",
-    "titulo": "Impressora 3D Creality Ender 3 V3 SE/KE 2026 Novo, velocidade até 500 mm/s, controle inteligente",
-    "preco": "R$1.459,00",
-    "precoOriginal": "R$2.084,29",
-    "desconto": 30,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mthurw7v37k1a0",
-    "link": "https://s.shopee.com.br/80FGIXtvcq"
-  },
-  {
-    "id": "47310852087",
-    "titulo": "Processador AMD Ryzen 5 5500, 6-Cores, 12-Threads, 3.6GHz (4.2GHz Turbo), 16MB, AM4, BOX",
-    "preco": "R$729,00",
-    "precoOriginal": "R$911,25",
-    "desconto": 20,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-822yh-mogehxmce5n1ef",
-    "link": "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1001075556%2F47310852087&affiliate_id=18399060754&sub_id=int3ch"
-  },
-  {
-    "id": "47319671950",
-    "titulo": "Placa Mãe ASRock A520M-HVS, Chipset A520, AMD AM4, mATX, DDR4",
-    "preco": "R$469,90",
-    "precoOriginal": "R$602,44",
-    "desconto": 22,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mul23qljbklfc2",
-    "link": "https://s.shopee.com.br/8fUxJPf9GA"
-  },
-  {
-    "id": "52763659954",
-    "titulo": "Placa Mãe MSI A520M-A PRO, DDR4, Socket AMD AM4, mATX, Chipset A520, MSIA520MAPRO",
-    "preco": "R$529,00",
-    "precoOriginal": "R$661,25",
-    "desconto": 20,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mqfq2358e6f5cc",
-    "link": "https://s.shopee.com.br/9ARDuKdFFF"
-  },
-  {
-    "id": "58267939941",
-    "titulo": "Bambu Lab Impressora 3D A1 Combo Ams Lite",
-    "preco": "R$4.899,00",
-    "precoOriginal": "R$5.631,03",
-    "desconto": 13,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a4-mszn3mw7p8ua84",
-    "link": "https://s.shopee.com.br/4LLy9YxYnQ"
-  },
-  {
-    "id": "22394860526",
-    "titulo": "TP-Link Deco BE65 (1 un.) Mesh Wi-Fi 7 BE11000, Tri-band, cobertura até 210 m², 200 dispositivos",
-    "preco": "R$1.272,63",
-    "precoOriginal": "R$2.313,87",
-    "desconto": 45,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mke67skz3s3l18",
-    "link": "https://s.shopee.com.br/6fjsi588eB"
-  },
-  {
-    "id": "23099675507",
-    "titulo": "CREALITY Impressora 3d Hi Combo Com Sistema Multicolor,Velocidade de impressão de 600 mm/s",
-    "preco": "R$2.299,00",
-    "precoOriginal": "R$2.803,66",
-    "desconto": 18,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mspbdzx1xf5x85",
-    "link": "https://s.shopee.com.br/8Ks6h9seww"
-  },
-  {
-    "id": "27223366947",
-    "titulo": "ATTACK SHARK X68HE Teclado Mecânico Magnético RGB 8K E-Sports De Eixo 0.01mm RT Precisão 128K",
-    "preco": "R$302,13",
-    "precoOriginal": "R$472,08",
-    "desconto": 36,
-    "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mhk9xosyuuiq05",
-    "link": "https://s.shopee.com.br/30qaLIaZos"
-  },
-  {
-    "id": "50155721884",
-    "titulo": "Teclado Mecânico Bluetooth Attack Shark X85 RGB , Botões De Metal , Trimodo 2.4G , Troca Quente De Teclas Completas , Wi",
-    "preco": "R$328,29",
-    "precoOriginal": "R$489,99",
-    "desconto": 33,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvb-mifnfv5ur2m899",
-    "link": "https://s.shopee.com.br/AUwcl7CsvB"
-  },
-  {
-    "id": "23799322848",
-    "titulo": "TP-Link Deco X50 (3 un.) Mesh Wi-Fi 6 AX3000, Dual band, cobre até 600 m², 150 dispositivos",
-    "preco": "R$1.030,53",
-    "precoOriginal": "R$1.662,15",
-    "desconto": 38,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mke5icst998i02",
-    "link": "https://s.shopee.com.br/7Ag9J06EdE"
-  },
-  {
-    "id": "23197750283",
-    "titulo": "Gabinete Gamer Mancer CV550, Mid-Tower, Lateral de Vidro, Preto, MCR-CV550-BK",
-    "preco": "R$354,90",
-    "precoOriginal": "R$695,88",
-    "desconto": 49,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk14n3cfb6dcaf",
-    "link": "https://s.shopee.com.br/gSfZ2iaDb"
-  },
-  {
-    "id": "42322231634",
-    "titulo": "Teclado Mecânico Com Botão De Metal Attack Shark K86 , Tela TFT , Troca Quente , RGB , Bluetooth/Sem Fio , Para Jogos Ma",
-    "preco": "R$409,00",
-    "precoOriginal": "R$552,70",
-    "desconto": 26,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824j4-mf7zz1pslwjz65",
-    "link": "https://s.shopee.com.br/1D0FoqrE6"
+    "link": "https://s.shopee.com.br/70Mo33tNrT"
   }
 ]
