@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Fonte Redragon Charge 650w 80+ Bronze Frc-650 Preto",
+    "preco": "R$278,91",
+    "link": "https://meli.la/1YZYLtp",
+    "precoOriginal": "R$397,08",
+    "desconto": 30,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_851523-MLA105599734506_012026-F.jpg"
+  },
+  {
     "titulo": "Notebook Acer Aspire 5 R478, Ryzen 5 5500U, RAM 16GB, SSD 512GB, 15,6\" Linux Gutta - A515-45-R478",
     "preco": "R$3.672,00",
     "link": "https://meli.la/19GTF4q",
@@ -284,11 +292,5 @@
     "precoOriginal": "R$1.220,00",
     "desconto": 43,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_956174-MLA122186941244_122026-F.jpg"
-  },
-  {
-    "titulo": "Fone de Ouvido Gamer In-ear Mertto BX17 Sem Fio Bluetooth Com Microfone",
-    "preco": "R$93,99",
-    "link": "https://meli.la/16DMxNu",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_606289-MLA99454372920_112025-F.jpg"
   }
 ]
