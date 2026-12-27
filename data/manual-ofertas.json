@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Notebook Acer Aspire Go 15 Touch com Processador Intel Core i5 13ª Geração 8GB de Memória RAM DDR5 Armazenamento 512GB SSD Tela 15.6\" Full HD Touchscreen IPS Windows 11 AG15-71PT-58SX",
+    "preco": "R$4.229,00",
+    "link": "https://meli.la/237VTV3",
+    "precoOriginal": "R$5.799,00",
+    "desconto": 27,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_957903-MLA115407391396_082026-F.jpg"
+  },
+  {
     "titulo": "Processador AMD Ryzen 5 5500 Boxed 100-100000457BOX AM4 Zen 3 6 Núcleos 12 Threads 3,6GHz Boost 4,2GHz Cache 19MB TDP 65W DDR4 3200 MT/s PCIe 3.0 Desbloqueado Cooler Wraith Stealth Sem Vídeo Integrado",
     "preco": "R$699,00",
     "link": "https://meli.la/1eggmND",
@@ -292,11 +300,5 @@
     "precoOriginal": "R$2.699,00",
     "desconto": 30,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_911157-MLA122490855486_122026-F.jpg"
-  },
-  {
-    "titulo": "Soundbar Trust Arys, Usb, 12w Rms, Preto",
-    "preco": "R$154,51",
-    "link": "https://meli.la/1egzsTg",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_802531-MLA96878535885_102025-F.jpg"
   }
 ]
