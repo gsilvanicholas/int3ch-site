@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Impressora 3D Bambu Lab A1 Combo AMS Lite Bivolt",
+    "preco": "R$4.049,00",
+    "link": "https://meli.la/32NHodL",
+    "precoOriginal": "R$4.409,00",
+    "desconto": 8,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_655688-MLA108658783524_032026-F.jpg"
+  },
+  {
     "titulo": "Tablet Samsung Galaxy Tab S10 FE 5G 128GB 8GB RAM 10,9 S Pen",
     "preco": "R$2.960,00",
     "link": "https://meli.la/2LvwuMK",
@@ -288,13 +296,5 @@
     "precoOriginal": "R$499,98",
     "desconto": 45,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_966511-MLA115053439315_072026-F.jpg"
-  },
-  {
-    "titulo": "Notebook Acer Aspire 5 15.6 Fhd I5-12450h 256gb Ssd 8gb Cor Cinza",
-    "preco": "R$3.399,00",
-    "link": "https://meli.la/1ZirujA",
-    "precoOriginal": "R$4.999,00",
-    "desconto": 32,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_867542-MLA99527267704_122025-F.jpg"
   }
 ]
