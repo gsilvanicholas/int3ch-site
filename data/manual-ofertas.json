@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Tablet Samsung Galaxy Tab A11 Wi-Fi de 64GB com 4GB RAM e Tela de 8.7\" Prata",
+    "preco": "R$1.083,00",
+    "link": "https://meli.la/1GRdXVC",
+    "precoOriginal": "R$1.749,00",
+    "desconto": 38,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_694324-MLA114610060065_072026-F.jpg"
+  },
+  {
     "titulo": "Roteador Mw301r Wireless Mercusys N 300mbps Branco Bivolt",
     "preco": "R$75,90",
     "link": "https://meli.la/2zMiUpg",
@@ -288,11 +296,5 @@
     "precoOriginal": "R$899,90",
     "desconto": 45,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_813082-MLA111245532356_052026-F.jpg"
-  },
-  {
-    "titulo": "Monitor Gamer Novantes De 20\" Com 75hz, 5ms E Alto-falantes Integrados Preto",
-    "preco": "R$265,05",
-    "link": "https://meli.la/24Zh69f",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_718581-MLA117795367144_102026-F.jpg"
   }
 ]
