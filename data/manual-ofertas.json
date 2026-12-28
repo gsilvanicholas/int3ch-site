@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Tablet Xiaomi Black Shark Pad SE 4G Wi-Fi 128GB 4GB RAM 10,1\" HD Android 16 Helio G85 6600 mAh Preto",
+    "preco": "R$1.099,00",
+    "link": "https://meli.la/2EKDYRV",
+    "precoOriginal": "R$1.499,00",
+    "desconto": 27,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_716225-MLA122856937243_122026-F.jpg"
+  },
+  {
     "titulo": "Volante Gamer Pcyes W270 Para Pc, Xbox E Playstation Force Feedback, Pedais E Câmbio, Usb",
     "preco": "R$1.271,00",
     "link": "https://meli.la/19grf3j",
@@ -290,13 +298,5 @@
     "precoOriginal": "R$211,00",
     "desconto": 14,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_859810-MLB114956279599_072026-F.jpg"
-  },
-  {
-    "titulo": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
-    "preco": "R$507,30",
-    "link": "https://meli.la/27DezEQ",
-    "precoOriginal": "R$899,00",
-    "desconto": 44,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_652104-MLA96195278152_102025-F.jpg"
   }
 ]
