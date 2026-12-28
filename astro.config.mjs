@@ -34,6 +34,7 @@ const POSTS_BLOG = [
   '8gb-vram-suficiente-2026',
   '1x16gb-ou-2x8gb-dual-channel',
   'teclado-hall-effect-magnetico-vale-a-pena',
+  'nobreak-para-pc-quantos-va',
 ];
 
 // Noticias tambem sao SSR (mesmo motivo do blog) - mesma lista manual.
