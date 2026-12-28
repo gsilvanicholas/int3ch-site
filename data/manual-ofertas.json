@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Processador Intel Core i5-14400 10 Núcleos 4.7GHz LGA 1700",
+    "preco": "R$1.329,00",
+    "link": "https://meli.la/2BZhznq",
+    "precoOriginal": "R$1.835,00",
+    "desconto": 28,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_851047-MLA123644136553_122026-F.jpg"
+  },
+  {
     "titulo": "Monitor Gamer Asus Tuf Vg27aqme5f 27 Quad Hd 255hz Fast Ips Preto",
     "preco": "R$1.343,00",
     "link": "https://meli.la/2qoYTgw",
@@ -294,11 +302,5 @@
     "preco": "R$799,90",
     "link": "https://meli.la/1hTuyDf",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_755874-MLA119779974189_102026-F.jpg"
-  },
-  {
-    "titulo": "Teclado Sem Fio Bluetooth Abnt2 Inova Silencioso Recarregável Para Notebook Android E Windows, Branco Português Brasil",
-    "preco": "R$162,32",
-    "link": "https://meli.la/29hHSKu",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_814271-MLA111020666063_042026-F.jpg"
   }
 ]
