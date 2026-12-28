@@ -1,7 +1,7 @@
 ---
 title: "Nobreak para PC: quantos VA você precisa e por que a forma de onda importa"
 description: "Como estimar o VA certo de nobreak pro seu PC, monitor e roteador, e por que uma fonte ATX com PFC ativo pode exigir nobreak senoidal puro."
-pubDate: 2026-12-28T14:16:00-03:00
+pubDate: 2026-12-28T11:37:00-03:00
 tags: ["hardware", "nobreak", "guia"]
 ---
 
