@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Monitor LED 19\" ViewPro Resolução 1440x900 HDMI VGA VESA Preto",
+    "preco": "R$209,90",
+    "link": "https://meli.la/1teMM4E",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_774002-MLA99575745486_122025-F.jpg"
+  },
+  {
     "titulo": "Memória Ram DDR4 16gb 3200mhz (1x16gb) Kingston Fury Beast Cor Preta",
     "preco": "R$1.000,00",
     "link": "https://meli.la/2evQqDy",
@@ -286,13 +292,5 @@
     "preco": "R$979,00",
     "link": "https://meli.la/2fPd3bx",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_990428-MLA120708361838_112026-F.jpg"
-  },
-  {
-    "titulo": "Placa Mae B550m-k Prime Hdmi Ddr4 Asus Preto",
-    "preco": "R$626,16",
-    "link": "https://meli.la/1tqWkvS",
-    "precoOriginal": "R$856,86",
-    "desconto": 27,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_634979-MLU69125966501_042023-F.jpg"
   }
 ]
