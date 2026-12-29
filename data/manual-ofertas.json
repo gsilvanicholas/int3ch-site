@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Fonte MSI MAG A650GN II 650W 80 Plus Gold ATX 3.1",
+    "preco": "R$379,00",
+    "link": "https://meli.la/1EeDjFC",
+    "precoOriginal": "R$419,00",
+    "desconto": 10,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_696988-MLA109968756871_042026-F.jpg"
+  },
+  {
     "titulo": "Monitor Gamer LG UltraGear Curvo 34\"- QuadHD 2K, UltraWide 1800R, 160Hz, 1ms (MBR), AMD FreeSync Premium, HDR10, MaxxAudio, Preto -34G600A",
     "preco": "R$1.993,00",
     "link": "https://meli.la/2mvZjFh",
@@ -282,13 +290,5 @@
     "preco": "R$75,90",
     "link": "https://meli.la/2zMiUpg",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_715972-MLA96402661471_102025-F.jpg"
-  },
-  {
-    "titulo": "Redragon Rock GD-312 SSD 480GB 2.5″ SATA III Design Gamer Minimalista Preto",
-    "preco": "R$374,25",
-    "link": "https://meli.la/1fz4siU",
-    "precoOriginal": "R$656,78",
-    "desconto": 43,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_606458-MLA99986818487_112025-F.jpg"
   }
 ]
