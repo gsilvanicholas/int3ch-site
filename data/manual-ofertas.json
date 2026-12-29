@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Controle Microsoft Wireless Carbon Black para Xbox Series X|S e PC",
+    "preco": "R$373,41",
+    "link": "https://meli.la/11pXvoj",
+    "precoOriginal": "R$499,99",
+    "desconto": 25,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_768590-MLA123854085159_122026-F.jpg"
+  },
+  {
     "titulo": "Roteador Deco BE22 Mesh Wi-fi 7 Dual Band Be3600 Com 3 Unidades TP-Link",
     "preco": "R$1.234,00",
     "link": "https://meli.la/1URSQYA",
@@ -284,13 +292,5 @@
     "precoOriginal": "R$397,08",
     "desconto": 30,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_851523-MLA105599734506_012026-F.jpg"
-  },
-  {
-    "titulo": "Notebook Acer Aspire 5 R478, Ryzen 5 5500U, RAM 16GB, SSD 512GB, 15,6\" Linux Gutta - A515-45-R478",
-    "preco": "R$3.672,00",
-    "link": "https://meli.la/19GTF4q",
-    "precoOriginal": "R$5.712,00",
-    "desconto": 36,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_697816-MLA117490522445_092026-F.jpg"
   }
 ]
