@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Roteador Deco BE22 Mesh Wi-fi 7 Dual Band Be3600 Com 3 Unidades TP-Link",
+    "preco": "R$1.234,00",
+    "link": "https://meli.la/1URSQYA",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_805067-MLA93924267974_102025-F.jpg"
+  },
+  {
     "titulo": "Notebook Acer Aspire 5 15.6 Fhd I5-12450h 256gb Ssd 8gb Cor Cinza",
     "preco": "R$3.399,00",
     "link": "https://meli.la/1ZirujA",
@@ -286,13 +292,5 @@
     "precoOriginal": "R$5.712,00",
     "desconto": 36,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_697816-MLA117490522445_092026-F.jpg"
-  },
-  {
-    "titulo": "TP-Link Deco X10(2-pack) Roteador Mesh Wifi6 AX1500 Cobre até 360m²",
-    "preco": "R$486,40",
-    "link": "https://meli.la/2Ut5f28",
-    "precoOriginal": "R$749,90",
-    "desconto": 35,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_930967-MLA99476922672_112025-F.jpg"
   }
 ]
