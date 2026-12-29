@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Notebook Acer Aspire 5 15.6 Fhd I5-12450h 256gb Ssd 8gb Cor Cinza",
+    "preco": "R$3.399,00",
+    "link": "https://meli.la/1ZirujA",
+    "precoOriginal": "R$4.999,00",
+    "desconto": 32,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_867542-MLA99527267704_122025-F.jpg"
+  },
+  {
     "titulo": "Emeet Pixy 4k 30Fps Ai Tracking Autofoco Dual Ptz Webcam 300° 1080P 60Fps Camera Para Pc Com Tripé Microfone Kit VideoConferencia",
     "preco": "R$620,02",
     "link": "https://meli.la/2zNR4Mc",
@@ -286,13 +294,5 @@
     "precoOriginal": "R$749,90",
     "desconto": 35,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_930967-MLA99476922672_112025-F.jpg"
-  },
-  {
-    "titulo": "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto",
-    "preco": "R$915,04",
-    "link": "https://meli.la/19arXKC",
-    "precoOriginal": "R$1.499,00",
-    "desconto": 39,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_929601-MLA99994006017_112025-F.jpg"
   }
 ]
