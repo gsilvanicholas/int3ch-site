@@ -1,57 +1,12 @@
 [
   {
-    "id": "58215218974",
-    "titulo": "Placa de Video GeForce NVIDIA PALIT RTX5080 16GB INFINITY 3 OC 3X - 256 BITS - HDMI/3X DP - NE75080U19T2-GB2035S",
-    "preco": "R$15.155,90",
-    "precoOriginal": "R$23.681,09",
-    "desconto": 36,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258w-mr8x23zt0ykh3a",
-    "link": "https://s.shopee.com.br/3BA5Ts7YXc"
-  },
-  {
     "id": "58200431434",
     "titulo": "Placa de Video XFX Radeon RX 9070 XT Swift Triple Fan Gaming Edition,16GB,GDDR6,256-bit,RX-97TSWF3B9",
     "preco": "R$8.823,52",
     "precoOriginal": "R$12.975,76",
     "desconto": 32,
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-821fu-mgs1jxcl4o3wc0",
-    "link": "https://s.shopee.com.br/gSkpvRzI4"
-  },
-  {
-    "id": "48118879736",
-    "titulo": "Placa de Vídeo MSI GeForce RTX 5080 INSPIRE 3X BLACK OC 16GB GDDR7 PCIe 5.0 DLSS4 Ray Tracing 912-V531-686",
-    "preco": "R$15.958,90",
-    "precoOriginal": "R$19.702,35",
-    "desconto": 19,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825au-mu124vdu6u4id5",
-    "link": "https://s.shopee.com.br/BWTuMIyco"
-  },
-  {
-    "id": "53708958737",
-    "titulo": "Placa de Vídeo NVIDIA GeForce INNO3D RTX5070 12GB TWIN X2  GDDR7  N50702-12D7-195064N",
-    "preco": "R$7.979,90",
-    "precoOriginal": "R$10.639,87",
-    "desconto": 25,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zv2-mn4mnzlzao769a",
-    "link": "https://s.shopee.com.br/1BP16CFAau"
-  },
-  {
-    "id": "58219585064",
-    "titulo": "Placa de Video Gigabyte GeForce RTX 3060 Windforce OC, 12GB, GDDR6, 192-bit, GV-N3060WF2OC-12GD-REV2.0",
-    "preco": "R$3.411,75",
-    "precoOriginal": "R$5.248,85",
-    "desconto": 35,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-mttktejtx05ff5",
-    "link": "https://s.shopee.com.br/3LTVgB6vCd"
-  },
-  {
-    "id": "58204977875",
-    "titulo": "Smart Tv Monitor 43'' Samsung Fhd LS43F6000FGXZD Tizen - Preto",
-    "preco": "R$1.697,90",
-    "precoOriginal": "R$2.978,77",
-    "desconto": 43,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mv3hwxo5hgqo12",
-    "link": "https://s.shopee.com.br/3BA5TuxXqb"
+    "link": "https://s.shopee.com.br/4VfVzbP5ge"
   },
   {
     "id": "23994510182",
@@ -63,49 +18,13 @@
     "link": "https://s.shopee.com.br/6Anh3WwYYK"
   },
   {
-    "id": "22494188044",
-    "titulo": "Placa de Video Asus GeForce RTX 5060 Ti Dual OC, 8GB, GDDR7, 128-bit, DUAL-RTX5060TI-O8G",
-    "preco": "R$4.305,99",
-    "precoOriginal": "R$5.980,54",
-    "desconto": 28,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra31-mbh5dw4zmq6yc6",
-    "link": "https://s.shopee.com.br/115attFnvt"
-  },
-  {
     "id": "23999182168",
     "titulo": "Placa de Video XFX Radeon RX 9070 XT Swift White Trip Fan Gaming Edt 16GB GDDR6 256-bit RX-97TSWF3W9",
     "preco": "R$8.823,52",
     "precoOriginal": "R$10.380,61",
     "desconto": 15,
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-82262-mhi4bnrvxs7c1e",
-    "link": "https://s.shopee.com.br/2qXFPuJjth"
-  },
-  {
-    "id": "58254556564",
-    "titulo": "Placa de Video Asus GeForce RTX 5060 Ti Prime OC Edition, 16GB, GDDR7, 128-bit, PRIME-RTX5060TI-O16G",
-    "preco": "R$7.411,75",
-    "precoOriginal": "R$8.823,51",
-    "desconto": 16,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zv-mk9tdyndxcsna8",
-    "link": "https://s.shopee.com.br/1qehtQCdFE"
-  },
-  {
-    "id": "40511086874",
-    "titulo": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo",
-    "preco": "R$699,00",
-    "precoOriginal": "R$1.270,91",
-    "desconto": 45,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcv7v7g8desy6b",
-    "link": "https://s.shopee.com.br/8KsBdNegR2"
-  },
-  {
-    "id": "58218836342",
-    "titulo": "Processador Amd Ryzen 7 5700x Oem Sem Cooler",
-    "preco": "R$1.299,90",
-    "precoOriginal": "R$1.999,85",
-    "desconto": 35,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtv3th9psf0n77",
-    "link": "https://s.shopee.com.br/3qPns1vRjY"
+    "link": "https://s.shopee.com.br/3qPpCNRd2i"
   },
   {
     "id": "22294768338",
@@ -114,7 +33,7 @@
     "precoOriginal": "R$6.661,93",
     "desconto": 17,
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-822zi-mi1xgj1z32ti46",
-    "link": "https://s.shopee.com.br/1BP1QqQ5HD"
+    "link": "https://s.shopee.com.br/4B2fazQMMc"
   },
   {
     "id": "23599023537",
@@ -123,52 +42,25 @@
     "precoOriginal": "R$967,09",
     "desconto": 45,
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-22090-5jckijnzfyhvd7",
-    "link": "https://s.shopee.com.br/115bEZCmMa"
+    "link": "https://s.shopee.com.br/AAJsk2cNeE"
   },
   {
-    "id": "58218093211",
-    "titulo": "Placa de Video Gigabyte GeForce RTX 5060 Ti Eagle Ice OC, 8GB, GDDR7, 128-bit, GV-N506TEAGLEOC-ICE-8GD",
-    "preco": "R$4.941,17",
-    "precoOriginal": "R$5.953,22",
-    "desconto": 17,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825at-mt43aot4z11e92",
-    "link": "https://s.shopee.com.br/4qILOSmIpl"
-  },
-  {
-    "id": "43480610762",
-    "titulo": "Placa de Vídeo Asus GeForce RTX 5060 Ti OC Dual , 16GB, GDDR7, 128-bit, DUAL-RTX5060TI-O16G",
-    "preco": "R$6.799,00",
-    "precoOriginal": "R$7.726,14",
-    "desconto": 12,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-820mv-mnuxxo5l9lvkcb",
-    "link": "https://s.shopee.com.br/9V491VjRgU"
-  },
-  {
-    "id": "55506694331",
-    "titulo": "Smart Monitor TV Samsung 43\" HD Plataforma Tizen™",
-    "preco": "R$1.684,90",
-    "precoOriginal": "R$2.216,97",
-    "desconto": 24,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mldy8de10umf98",
-    "link": "https://s.shopee.com.br/2qXF5IyoWZ"
+    "id": "58214659177",
+    "titulo": "Memória RAM 16GB DDR4 3200MHz CL16 Kingston Fury Beast Desktop XMP Alta Performance Compatível Intel AMD KF432C16BBA/16",
+    "preco": "R$1.375,00",
+    "precoOriginal": "R$2.500,00",
+    "desconto": 45,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mqwk5mepou85c2",
+    "link": "https://s.shopee.com.br/3g6P036jkt"
   },
   {
     "id": "22794814687",
     "titulo": "CREALITY | Impressora 3D CREALITY Oficial Ender-3 V3 SE Preto Velocidade 110/240V",
-    "preco": "R$1.459,00",
-    "precoOriginal": "R$2.559,65",
-    "desconto": 43,
+    "preco": "R$1.499,00",
+    "precoOriginal": "R$2.584,48",
+    "desconto": 42,
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mnnzr6xuxjpefa",
     "link": "https://s.shopee.com.br/70Mo33tNrT"
-  },
-  {
-    "id": "58203395564",
-    "titulo": "Placa de Video MSI GeForce RTX 3050 LP OC Edition, 6GB, GDDR6, 96-bit, 912V812023",
-    "preco": "R$1.899,00",
-    "precoOriginal": "R$2.373,75",
-    "desconto": 20,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82606-mjjay1gfkrnkb4",
-    "link": "https://s.shopee.com.br/gSkVHH4br"
   },
   {
     "id": "58221427277",
@@ -177,7 +69,7 @@
     "precoOriginal": "R$674,59",
     "desconto": 37,
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258n-murrxcfcb0n9b5",
-    "link": "https://s.shopee.com.br/3LTW0r3tdK"
+    "link": "https://s.shopee.com.br/7AgHAWnnjw"
   },
   {
     "id": "23694041533",
@@ -186,33 +78,141 @@
     "precoOriginal": "R$3.786,33",
     "desconto": 13,
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwi-m00bdd9wuz6d07",
-    "link": "https://s.shopee.com.br/W9KdcScd1"
+    "link": "https://s.shopee.com.br/gSnQYdgSt"
   },
   {
-    "id": "58019762507",
-    "titulo": "Processador AMD Ryzen 5 5500 AM4 3.6GHz 4.2GHz Turbo 6 Cores 12 Threads 16MB Com cooler",
-    "preco": "R$749,90",
-    "precoOriginal": "R$1.041,53",
-    "desconto": 28,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82596-munkp8p0lfy987",
-    "link": "https://s.shopee.com.br/4VfUfFsuNU"
+    "id": "21499903362",
+    "titulo": "KIT UPGRADE AMD RYZEN 7 5700G + 16GB DDR4 3200MHz + PLACA MÃE A520 AM4",
+    "preco": "R$3.468,00",
+    "precoOriginal": "R$3.896,63",
+    "desconto": 11,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mqfasdnq2z2be3",
+    "link": "https://s.shopee.com.br/9fNc97eHfB"
   },
   {
-    "id": "58220375944",
-    "titulo": "Monitor Samsung Essential S3 24 Polegadas Full HD IPS 120Hz 5ms HDMI Preto LS24F320",
-    "preco": "R$635,98",
-    "precoOriginal": "R$895,75",
+    "id": "53818520554",
+    "titulo": "Impressora 3D Creality Hi Combo 500mms Nivelamento Automátic",
+    "preco": "R$3.599,90",
+    "precoOriginal": "R$4.799,87",
+    "desconto": 25,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258u-mtp7zrvjulmsfd",
+    "link": "https://s.shopee.com.br/6VQXS8vHsQ"
+  },
+  {
+    "id": "22098741523",
+    "titulo": "Fonte Corsair RM650e, 650W, Full-Modular, ATX 3.1, PCIe 5.1, Cybenetics Gold, Preto, CP-9020302-BR",
+    "preco": "R$746,90",
+    "precoOriginal": "R$1.358,00",
+    "desconto": 45,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvj-mc7yogd50r5d5e",
+    "link": "https://s.shopee.com.br/8VBcO3FFgu"
+  },
+  {
+    "id": "22198561709",
+    "titulo": "Placa Mae Asus TUF Gaming, DDR4, Socket AMD AM4, M-ATX, Chipset AMD A520, TUF-GAMING-A520M-PLUS-II",
+    "preco": "R$833,90",
+    "precoOriginal": "R$1.082,99",
+    "desconto": 23,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rasd-ma8xantu2a1z1a",
+    "link": "https://s.shopee.com.br/80FOA3kd2l"
+  },
+  {
+    "id": "23398717873",
+    "titulo": "Teclado Gamer Aula F75 Bluetooth 2.4g Sem Fio Com Fio Modo Três Mecânico Para Pc Laptop Pbt RGB",
+    "preco": "R$379,88",
+    "precoOriginal": "R$759,76",
+    "desconto": 50,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvy-mc88bw4rghrm36",
+    "link": "https://s.shopee.com.br/qmAheS9xq"
+  },
+  {
+    "id": "23594221068",
+    "titulo": "Teclado Mecânico Aula F99 Bluetooth 5.0/2.4ghz Português Brasil ANSI E ABNT2",
+    "preco": "R$416,96",
+    "precoOriginal": "R$801,85",
+    "desconto": 48,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc890rnd3f1cae",
+    "link": "https://s.shopee.com.br/BWTuQUhJm"
+  },
+  {
+    "id": "23494221190",
+    "titulo": "AULA F87 Pro  Teclado Mecânico Sem Fio Personalizado Tri-mode ANSI/ABNT2",
+    "preco": "R$355,60",
+    "precoOriginal": "R$697,25",
+    "desconto": 49,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyc-mc88e3avlndl7a",
+    "link": "https://s.shopee.com.br/2VuOgiLoaG"
+  },
+  {
+    "id": "23899646280",
+    "titulo": "Impressora 3D Creality Ender 3 V3 SE/KE 2026 Novo, velocidade até 500 mm/s, controle inteligente",
+    "preco": "R$1.499,00",
+    "precoOriginal": "R$2.111,27",
     "desconto": 29,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mu9footqzxtsf4",
-    "link": "https://s.shopee.com.br/AKdG15WGJQ"
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mthurw7v37k1a0",
+    "link": "https://s.shopee.com.br/5VY0GIz5uG"
   },
   {
-    "id": "26445970782",
-    "titulo": "Monitor Gamer Samsung 27'' FHD 120Hz 5ms HDMI - LS27F320GALM",
-    "preco": "R$729,90",
-    "precoOriginal": "R$999,86",
-    "desconto": 27,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ae-mtpchbktnxu251",
-    "link": "https://s.shopee.com.br/2VuOgh05Cf"
+    "id": "53013532805",
+    "titulo": "Teclado Mecânico AULA L99 Sem Fio 3 Modos 84 Teclas Tela Touch 3,98 Polegadas RGB Retroiluminado Troca a Quente 8000mAh",
+    "preco": "R$559,31",
+    "precoOriginal": "R$932,18",
+    "desconto": 40,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257u-mubs4ds38xs665",
+    "link": "https://s.shopee.com.br/40jDnryCn0"
+  },
+  {
+    "id": "56368091064",
+    "titulo": "AULA L99 Teclado Mecânico de Tripla Conexão com Tela Inteligente, Troca a Quente, Teclas PBT, Teclado Wireless 8000mAh,",
+    "preco": "R$518,00",
+    "precoOriginal": "R$877,97",
+    "desconto": 41,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257s-mxau00y0zgut17",
+    "link": "https://s.shopee.com.br/50bkzhuOl6"
+  },
+  {
+    "id": "47319671950",
+    "titulo": "Placa Mãe ASRock A520M-HVS, Chipset A520, AMD AM4, mATX, DDR4",
+    "preco": "R$469,90",
+    "precoOriginal": "R$602,44",
+    "desconto": 22,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mul23qljbklfc2",
+    "link": "https://s.shopee.com.br/9ph2LQdeKC"
+  },
+  {
+    "id": "53468271870",
+    "titulo": "Teclado de Jogos RGB sem Fio com 3 Modos AULA L99: 84 teclas, tela sensível ao toque de 98 polegadas, bateria de",
+    "preco": "R$559,32",
+    "precoOriginal": "R$916,92",
+    "desconto": 39,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134253-8258b-mtdowlqwp5hd2a",
+    "link": "https://s.shopee.com.br/4LM4CTww72"
+  },
+  {
+    "id": "52763659954",
+    "titulo": "Placa Mãe MSI A520M-A PRO, DDR4, Socket AMD AM4, mATX, Chipset A520, MSIA520MAPRO",
+    "preco": "R$529,00",
+    "precoOriginal": "R$661,25",
+    "desconto": 20,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mqfq2358e6f5cc",
+    "link": "https://s.shopee.com.br/A00SXjd0zD"
+  },
+  {
+    "id": "58267939941",
+    "titulo": "Bambu Lab Impressora 3D A1 Combo Ams Lite",
+    "preco": "R$4.899,00",
+    "precoOriginal": "R$5.631,03",
+    "desconto": 13,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a4-mszn3mw7p8ua84",
+    "link": "https://s.shopee.com.br/1gLJIBmvd3"
+  },
+  {
+    "id": "48719782556",
+    "titulo": "Memória RAM Kingston 8GB DDR4 2666MHz Desktop PC Nova Lacrada com Garantia",
+    "preco": "R$349,00",
+    "precoOriginal": "R$612,28",
+    "desconto": 43,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mvag5dspsi6b9c",
+    "link": "https://s.shopee.com.br/5LEcz70OMq"
   }
 ]
