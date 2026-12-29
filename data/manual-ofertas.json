@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Memória Ram DDR4 16gb 3200mhz (1x16gb) Kingston Fury Beast Cor Preta",
+    "preco": "R$1.000,00",
+    "link": "https://meli.la/2evQqDy",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_980958-MLA99558099424_122025-F.jpg"
+  },
+  {
     "titulo": "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto",
     "preco": "R$416,02",
     "link": "https://meli.la/1jo9cqw",
@@ -288,13 +294,5 @@
     "precoOriginal": "R$856,86",
     "desconto": 27,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_634979-MLU69125966501_042023-F.jpg"
-  },
-  {
-    "titulo": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB",
-    "preco": "R$703,90",
-    "link": "https://meli.la/15usb2W",
-    "precoOriginal": "R$999,00",
-    "desconto": 30,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-F.jpg"
   }
 ]
