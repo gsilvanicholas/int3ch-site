@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Teclado Mecânico E-yooso Z-686 Rgb Abnt2 Switch Red Branco Inglês Us",
+    "preco": "R$145,99",
+    "link": "https://meli.la/1FiYv2Y",
+    "precoOriginal": "R$259,00",
+    "desconto": 44,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_841847-CBT51895702522_102022-F.jpg"
+  },
+  {
     "titulo": "TP-Link Deco X10(3-pack) Roteador Mesh Wifi6 AX1500 Cobre até 520m²",
     "preco": "R$712,21",
     "link": "https://meli.la/2pVZFTc",
@@ -284,13 +292,5 @@
     "precoOriginal": "R$1.835,00",
     "desconto": 28,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_851047-MLA123644136553_122026-F.jpg"
-  },
-  {
-    "titulo": "Monitor Gamer Asus Tuf Vg27aqme5f 27 Quad Hd 255hz Fast Ips Preto",
-    "preco": "R$1.343,00",
-    "link": "https://meli.la/2qoYTgw",
-    "precoOriginal": "R$1.878,00",
-    "desconto": 28,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_643272-MLB119752483686_112026-F.jpg"
   }
 ]
