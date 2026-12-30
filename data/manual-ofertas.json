@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Placa de Vídeo Pcyes Nvidia GeForce RTX 3050 8GB GDDR6 4K Black Edition",
+    "preco": "R$1.988,00",
+    "link": "https://meli.la/2DZxrtE",
+    "precoOriginal": "R$3.099,00",
+    "desconto": 36,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_682705-MLA100067066185_122025-F.jpg"
+  },
+  {
     "titulo": "Impressora Multifuncional L4360 Wi-fi Ecotank Epson",
     "preco": "R$1.493,00",
     "link": "https://meli.la/1iwXew4",
@@ -284,13 +292,5 @@
     "precoOriginal": "R$3.099,00",
     "desconto": 22,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_600475-MLA113038325206_072026-F.jpg"
-  },
-  {
-    "titulo": "Impressora 3D Bambu Lab A1 Combo AMS Lite Bivolt",
-    "preco": "R$4.049,00",
-    "link": "https://meli.la/32NHodL",
-    "precoOriginal": "R$4.409,00",
-    "desconto": 8,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_655688-MLA108658783524_032026-F.jpg"
   }
 ]
