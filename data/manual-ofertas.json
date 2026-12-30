@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Notebook Acer Aspire 5 A515-45-R2A3 AMD Ryzen 5 5500U Windows 11 Home 8GB 512GB SSD 15,6' Full HD",
+    "preco": "R$3.782,00",
+    "link": "https://meli.la/1nQ75Jw",
+    "precoOriginal": "R$5.609,00",
+    "desconto": 33,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_759351-MLU77118311686_062024-F.jpg"
+  },
+  {
     "titulo": "Resina 3d Anycubic - Standard Cor Cinza - 1kg",
     "preco": "R$116,30",
     "link": "https://meli.la/2Ggup9a",
@@ -288,13 +296,5 @@
     "precoOriginal": "R$712,86",
     "desconto": 33,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_641445-MLA107256158981_022026-F.jpg"
-  },
-  {
-    "titulo": "No Break Nobreak Ragtech Senoidal Puro 1200VA 840W Bivolt Preto",
-    "preco": "R$700,71",
-    "link": "https://meli.la/2kVQejW",
-    "precoOriginal": "R$959,88",
-    "desconto": 27,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_950602-MLA119738023634_112026-F.jpg"
   }
 ]
