@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Roteador VPN Multi-wan Gigabit Load Balance TP-Link ER605 Omada (TL-R605)",
+    "preco": "R$375,00",
+    "link": "https://meli.la/2pryQvT",
+    "precoOriginal": "R$419,99",
+    "desconto": 11,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_946225-MLA122495466762_122026-F.jpg"
+  },
+  {
     "titulo": "Headset Logitech H390 USB-A com Microfone e Controle de Volume",
     "preco": "R$172,56",
     "link": "https://meli.la/1nxFVWT",
@@ -282,11 +290,5 @@
     "preco": "R$2.960,00",
     "link": "https://meli.la/2LvwuMK",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_927031-MLA83864289810_042025-F.jpg"
-  },
-  {
-    "titulo": "Roteador Huawei AX2S WiFi 6 Mesh+ Banda Dupla AX1500 com Controle Parental e 4 Antenas Externas",
-    "preco": "R$169,00",
-    "link": "https://meli.la/1Djx8nj",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_761101-MLA114281663137_072026-F.jpg"
   }
 ]
