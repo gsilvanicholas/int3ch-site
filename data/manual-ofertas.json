@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
+    "preco": "R$496,62",
+    "link": "https://meli.la/27DezEQ",
+    "precoOriginal": "R$899,00",
+    "desconto": 45,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_652104-MLA96195278152_102025-F.jpg"
+  },
+  {
     "titulo": "Placa de Vídeo Pcyes Nvidia GeForce RTX 3050 8GB GDDR6 4K Black Edition",
     "preco": "R$1.988,00",
     "link": "https://meli.la/2DZxrtE",
@@ -284,13 +292,5 @@
     "precoOriginal": "R$1.631,00",
     "desconto": 33,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_631761-MLA120433344516_112026-F.jpg"
-  },
-  {
-    "titulo": "Notebook Samsung Galaxy Book Go, Windows 11 Home, Snapdragon® 7c, 4gb, 128gb Ufs, 14'' Full Hd Led, 1.38kg Com Copilot Integrado",
-    "preco": "R$2.424,00",
-    "link": "https://meli.la/1jfZ3SD",
-    "precoOriginal": "R$3.099,00",
-    "desconto": 22,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_600475-MLA113038325206_072026-F.jpg"
   }
 ]
