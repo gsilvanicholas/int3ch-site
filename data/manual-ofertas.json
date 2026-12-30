@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Resina 3d Anycubic - Standard Cor Cinza - 1kg",
+    "preco": "R$116,30",
+    "link": "https://meli.la/2Ggup9a",
+    "precoOriginal": "R$186,25",
+    "desconto": 38,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_663977-MLB123327755457_122026-F.jpg"
+  },
+  {
     "titulo": "Impressora 3D Creality K2 SE FDM com Auto Nível e Impressão Rápida de 500 mm/s",
     "preco": "R$2.501,00",
     "link": "https://meli.la/1KUxVHm",
@@ -288,11 +296,5 @@
     "precoOriginal": "R$959,88",
     "desconto": 27,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_950602-MLA119738023634_112026-F.jpg"
-  },
-  {
-    "titulo": "Nobreak Intelbras Attiv 1200va Entrada Bivolt E Saida 127v",
-    "preco": "R$720,36",
-    "link": "https://meli.la/1VGrXq1",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_722731-MLA109746264411_032026-F.jpg"
   }
 ]
