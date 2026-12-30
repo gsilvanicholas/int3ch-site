@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Impressora Multifuncional L4360 Wi-fi Ecotank Epson",
+    "preco": "R$1.493,00",
+    "link": "https://meli.la/1iwXew4",
+    "precoOriginal": "R$1.879,00",
+    "desconto": 21,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_613602-MLA106862396453_022026-F.jpg"
+  },
+  {
     "titulo": "Roteador VPN Multi-wan Gigabit Load Balance TP-Link ER605 Omada (TL-R605)",
     "preco": "R$375,00",
     "link": "https://meli.la/2pryQvT",
@@ -284,11 +292,5 @@
     "precoOriginal": "R$4.409,00",
     "desconto": 8,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_655688-MLA108658783524_032026-F.jpg"
-  },
-  {
-    "titulo": "Tablet Samsung Galaxy Tab S10 FE 5G 128GB 8GB RAM 10,9 S Pen",
-    "preco": "R$2.960,00",
-    "link": "https://meli.la/2LvwuMK",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_927031-MLA83864289810_042025-F.jpg"
   }
 ]
