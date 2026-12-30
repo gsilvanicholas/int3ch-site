@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Impressora 3D Creality K2 SE FDM com Auto Nível e Impressão Rápida de 500 mm/s",
+    "preco": "R$2.501,00",
+    "link": "https://meli.la/1KUxVHm",
+    "precoOriginal": "R$3.799,00",
+    "desconto": 34,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_789737-MLA107800492909_022026-F.jpg"
+  },
+  {
     "titulo": "Controle Playstation Dualshock 4 Sony Cor Preto Ps4",
     "preco": "R$133,97",
     "link": "https://meli.la/2wsGVkj",
@@ -286,11 +294,5 @@
     "preco": "R$720,36",
     "link": "https://meli.la/1VGrXq1",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_722731-MLA109746264411_032026-F.jpg"
-  },
-  {
-    "titulo": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabilizer, Dynamic Action Sync, Preto -24U411B",
-    "preco": "R$529,00",
-    "link": "https://meli.la/1xu8h5Y",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_750767-MLA120880534596_112026-F.jpg"
   }
 ]
