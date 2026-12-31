@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Notebook ASUS Vivobook 15, AMD Ryzen 7 5825U, 16GB RAM, 512GB SSD, Linux KeepOS, Tela 15,6\" FHD, Cool Silver - M1502YA-NJ612",
+    "preco": "R$4.213,00",
+    "link": "https://meli.la/1xupChB",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_601440-MLA100034623519_122025-F.jpg"
+  },
+  {
     "titulo": "Notebook Lenovo Ideapad Slim 3 Intel Core 3 8gb 256gb W11 Luna Grey",
     "preco": "R$3.165,00",
     "link": "https://meli.la/2dTVHZN",
@@ -284,11 +290,5 @@
     "precoOriginal": "R$856,86",
     "desconto": 27,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_634979-MLU69125966501_042023-F.jpg"
-  },
-  {
-    "titulo": "Monitor LED 19\" ViewPro Resolução 1440x900 HDMI VGA VESA Preto",
-    "preco": "R$209,90",
-    "link": "https://meli.la/1teMM4E",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_774002-MLA99575745486_122025-F.jpg"
   }
 ]
