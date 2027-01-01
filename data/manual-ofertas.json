@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Notebook Samsung Galaxy Book4 Intel Core 5-120U, Windows 11 Home, 8GB, 512GB SSD, Iris Xe, 15.6\" Full HD LED, 1.55kg",
+    "preco": "R$3.956,00",
+    "link": "https://meli.la/1vYiuvc",
+    "precoOriginal": "R$5.799,00",
+    "desconto": 32,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_871934-MLA114239529680_082026-F.jpg"
+  },
+  {
     "titulo": "Controle Sem Fio Nintendo Switch Gamepad Usb-c",
     "preco": "R$127,68",
     "link": "https://meli.la/1iHHeZy",
@@ -285,13 +293,5 @@
     "preco": "R$154,51",
     "link": "https://meli.la/1egzsTg",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_802531-MLA96878535885_102025-F.jpg"
-  },
-  {
-    "titulo": "Controle Microsoft Wireless Carbon Black para Xbox Series X|S e PC",
-    "preco": "R$373,41",
-    "link": "https://meli.la/11pXvoj",
-    "precoOriginal": "R$499,99",
-    "desconto": 25,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_768590-MLA123854085159_122026-F.jpg"
   }
 ]
