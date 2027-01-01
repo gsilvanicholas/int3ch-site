@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Galaxy Tab S10 Fe 128gb azul celeste, cor preta",
+    "preco": "R$2.917,00",
+    "link": "https://meli.la/18Thu1e",
+    "precoOriginal": "R$4.799,00",
+    "desconto": 39,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_761112-MLA84476856728_052025-F.jpg"
+  },
+  {
     "titulo": "JBL Go 5 - JBL - Caixa de Som Bluetooth Portátil com Até 10h de Bateria, À Prova d’Água, Poeira e Quedas, Auracast e AirTouch - Preta",
     "preco": "R$296,75",
     "link": "https://meli.la/2BHZAWc",
@@ -284,13 +292,5 @@
     "precoOriginal": "R$273,00",
     "desconto": 28,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_959772-MLA95935197577_102025-F.jpg"
-  },
-  {
-    "titulo": "Extensor Wi-fi 6 Mesh Ih3000 Com Roteamento Branco Intelbras",
-    "preco": "R$136,00",
-    "link": "https://meli.la/16JRC31",
-    "precoOriginal": "R$190,00",
-    "desconto": 28,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_617230-MLA100007774845_122025-F.jpg"
   }
 ]
