@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Epson L6370 Impressora Multifuncional Ecotank Bivolt Preto",
+    "preco": "R$2.200,00",
+    "link": "https://meli.la/2iVuRwo",
+    "precoOriginal": "R$2.649,00",
+    "desconto": 17,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_970722-MLA115539264244_082026-F.jpg"
+  },
+  {
     "titulo": "Impressora multifuncional monocromática HP LaserJet 432fdn",
     "preco": "R$2.100,00",
     "link": "https://meli.la/2RCMiLp",
@@ -279,13 +287,5 @@
     "precoOriginal": "R$186,25",
     "desconto": 38,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_663977-MLB123327755457_122026-F.jpg"
-  },
-  {
-    "titulo": "Impressora 3D Creality K2 SE FDM com Auto Nível e Impressão Rápida de 500 mm/s",
-    "preco": "R$2.501,00",
-    "link": "https://meli.la/1KUxVHm",
-    "precoOriginal": "R$3.799,00",
-    "desconto": 34,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_789737-MLA107800492909_022026-F.jpg"
   }
 ]
