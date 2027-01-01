@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Impressora Creality 3D Ender-3 V3 Se 220mm x 220mm x 250mm",
+    "preco": "R$1.311,00",
+    "link": "https://meli.la/2QApgCL",
+    "precoOriginal": "R$1.599,00",
+    "desconto": 18,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_697515-MLA96862837835_102025-F.jpg"
+  },
+  {
     "titulo": "Switch TP-Link LS1005G LiteWave 5 Portas Gigabit 10/100/1000mbps",
     "preco": "R$95,57",
     "link": "https://meli.la/32knuAN",
@@ -284,13 +292,5 @@
     "preco": "R$332,61",
     "link": "https://meli.la/1pkBYAh",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_832148-CBT121355966484_122026-F.jpg"
-  },
-  {
-    "titulo": "Monitor Gamer Asus Tuf Vg27aqme5f 27 Quad Hd 255hz Fast Ips",
-    "preco": "R$1.377,00",
-    "link": "https://meli.la/2qoYTgw",
-    "precoOriginal": "R$1.878,00",
-    "desconto": 27,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_643272-MLB119752483686_112026-F.jpg"
   }
 ]
