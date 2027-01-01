@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Impressora 3D FDM Bambu Lab A1 Bivolt",
+    "preco": "R$2.849,00",
+    "link": "https://meli.la/2WEeHrz",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_971204-MLA99948541879_112025-F.jpg"
+  },
+  {
     "titulo": "Impressora Multifuncional HP DeskJet Ink Advantage 2975 Colorida 1 USB 2.0 de alta velocidade Wi-Fi de banda dupla - 100 a 240 VCA - AJ4Y4A#AK4",
     "preco": "R$449,99",
     "link": "https://meli.la/1XxvAS2",
@@ -288,14 +294,5 @@
     "precoOriginal": "R$5.799,00",
     "desconto": 32,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_871934-MLA114239529680_082026-F.jpg"
-  },
-  {
-    "titulo": "Controle Sem Fio Nintendo Switch Gamepad Usb-c",
-    "preco": "R$127,68",
-    "link": "https://meli.la/1iHHeZy",
-    "precoOriginal": "R$155,65",
-    "desconto": 18,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_938428-CBT116151998400_092026-F.jpg",
-    "cupom": "{1} com cupom: ative na página do produto"
   }
 ]
