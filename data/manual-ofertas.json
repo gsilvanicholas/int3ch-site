@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Processador AMD Ryzen 5 5500 Boxed 100-100000457BOX AM4 Zen 3 6 Núcleos 12 Threads 3,6GHz Boost 4,2GHz Cache 19MB TDP 65W DDR4 3200 MT/s PCIe 3.0 Desbloqueado Cooler Wraith Stealth Sem Vídeo Integrado",
+    "preco": "R$729,00",
+    "link": "https://meli.la/1eggmND",
+    "precoOriginal": "R$1.220,00",
+    "desconto": 40,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_956174-MLA122186941244_122026-F.jpg"
+  },
+  {
     "titulo": "Suporte Articulado Mesa 2 Monitores 17 a 35 9kg ELG por Braço Pistão a Gás Giro 360° Altura 14 a 42cm VESA 100x100 Polegadas Preto F160N",
     "preco": "R$318,52",
     "link": "https://meli.la/1X7k1xY",
@@ -289,13 +297,5 @@
     "precoOriginal": "R$300,00",
     "desconto": 32,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_602465-MLA109377812999_032026-F.jpg"
-  },
-  {
-    "titulo": "Headset Havit Fuxi H3 Bluetooth 5.2 Gamer Sem Fio – Áudio Imersivo, Microfone e Baixa Latência",
-    "preco": "R$206,76",
-    "link": "https://meli.la/11WJQHp",
-    "precoOriginal": "R$339,99",
-    "desconto": 39,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_970987-MLA99507080258_112025-F.jpg"
   }
 ]
