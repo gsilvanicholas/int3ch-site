@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Mouse Logitech M220 Silent - Sem Fio - Imediato Cor Cinza",
+    "preco": "R$94,09",
+    "link": "https://meli.la/2hEckqD",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_748464-MLA96071755127_102025-F.jpg"
+  },
+  {
     "titulo": "Ssd Kingston Nv3 500gb M.2 2280 Nvme Pcie 4.0 5000mb/s",
     "preco": "R$667,46",
     "link": "https://meli.la/1HGDQsh",
@@ -285,11 +291,5 @@
     "precoOriginal": "R$229,90",
     "desconto": 25,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_688992-MLA96115225319_102025-F.jpg"
-  },
-  {
-    "titulo": "Notebook ASUS Vivobook Go 15 E1504FA-NJ836W AMD Ryzen 5 7520U 2,8 GHz 8GB 512GB SSD Windows 11 Home 15,6\" Full Hd Preto",
-    "preco": "R$3.199,00",
-    "link": "https://meli.la/18Jm3hZ",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_993199-MLA99451678190_112025-F.jpg"
   }
 ]
