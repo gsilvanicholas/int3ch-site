@@ -50,6 +50,7 @@ const NOTICIAS = [
   'pimax-spation-mini-pc-steamos',
   'sapphire-alerta-preco-radeon-rx-9000',
   'asus-rog-monitores-oled-ces-2027',
+  'pulsar-p1-supercaliber-ces-2027',
 ];
 
 // Guias (funis) tambem sao SSR - mesma lista manual. Atualizar ao adicionar
