@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Impressora multifuncional colorida Canon Pixma G3110 com Wi-Fi",
+    "preco": "R$790,28",
+    "link": "https://meli.la/2abVP98",
+    "precoOriginal": "R$1.099,00",
+    "desconto": 28,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_935600-MLA99926134671_112025-F.jpg"
+  },
+  {
     "titulo": "Epson L6370 Impressora Multifuncional Ecotank Bivolt Preto",
     "preco": "R$2.200,00",
     "link": "https://meli.la/2iVuRwo",
@@ -279,13 +287,5 @@
     "precoOriginal": "R$5.609,00",
     "desconto": 33,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_759351-MLU77118311686_062024-F.jpg"
-  },
-  {
-    "titulo": "Resina 3d Anycubic - Standard Cor Cinza - 1kg",
-    "preco": "R$116,30",
-    "link": "https://meli.la/2Ggup9a",
-    "precoOriginal": "R$186,25",
-    "desconto": 38,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_663977-MLB123327755457_122026-F.jpg"
   }
 ]
