@@ -54,15 +54,6 @@
     "link": "https://s.shopee.com.br/2VuWKVYcAU"
   },
   {
-    "id": "58204977875",
-    "titulo": "Smart Tv Monitor 43'' Samsung Fhd LS43F6000FGXZD Tizen - Preto",
-    "preco": "R$1.697,90",
-    "precoOriginal": "R$2.978,77",
-    "desconto": 43,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mv3hwxo5hgqo12",
-    "link": "https://s.shopee.com.br/7pw2gM9704"
-  },
-  {
     "id": "22094233987",
     "titulo": "Placa Mãe Asus Prime B550M-A WiFi II, Chipset B550, AMD AM4, mATX, DDR4, 90MB19X0-M0EAY0",
     "preco": "R$1.044,99",
@@ -214,5 +205,14 @@
     "desconto": 34,
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-821d0-mh26c06yummndf",
     "link": "https://s.shopee.com.br/5frY6LidQN"
+  },
+  {
+    "id": "23998121782",
+    "titulo": "Placa Mae Gigabyte B550M Aorus Elite DDR4 Socket AM4 Chipset AMD B550",
+    "preco": "R$1.123,90",
+    "precoOriginal": "R$1.605,57",
+    "desconto": 30,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra0s-m54blnnfeaqm99",
+    "link": "https://s.shopee.com.br/9V4GfOU2eC"
   }
 ]
