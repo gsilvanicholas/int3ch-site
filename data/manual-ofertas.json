@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Switch TP-Link LS1005G LiteWave 5 Portas Gigabit 10/100/1000mbps",
+    "preco": "R$95,57",
+    "link": "https://meli.la/32knuAN",
+    "precoOriginal": "R$119,90",
+    "desconto": 20,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_796484-MLA122255117738_122026-F.jpg"
+  },
+  {
     "titulo": "Câmera Webcam Logitech C920e Full Hd 1080p Notebook C Caixa",
     "preco": "R$289,39",
     "link": "https://meli.la/2ZPMoj2",
@@ -284,11 +292,5 @@
     "precoOriginal": "R$1.878,00",
     "desconto": 27,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_643272-MLB119752483686_112026-F.jpg"
-  },
-  {
-    "titulo": "Fone De Ouvido Soundcore by Anker P20i Graves Poderosos e Impactantes Bluetooth 5.3 30H de Reprodução Resistência à Água 2 Mics IA para Chamadas Claras Personalização de Som via App Cor Preto",
-    "preco": "R$149,00",
-    "link": "https://meli.la/2eCieKs",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_730568-MLA99983575997_112025-F.jpg"
   }
 ]
