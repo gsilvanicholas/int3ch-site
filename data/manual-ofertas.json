@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Air Cooler DeepCool AK400 RD Redragon Preto Intel e AMD",
+    "preco": "R$202,71",
+    "link": "https://meli.la/2UnerNq",
+    "precoOriginal": "R$300,00",
+    "desconto": 32,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_602465-MLA109377812999_032026-F.jpg"
+  },
+  {
     "titulo": "Headset Havit Fuxi H3 Bluetooth 5.2 Gamer Sem Fio – Áudio Imersivo, Microfone e Baixa Latência",
     "preco": "R$206,76",
     "link": "https://meli.la/11WJQHp",
@@ -282,13 +290,5 @@
     "preco": "R$1.234,00",
     "link": "https://meli.la/1URSQYA",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_805067-MLA93924267974_102025-F.jpg"
-  },
-  {
-    "titulo": "Notebook Acer Aspire 5 15.6 Fhd I5-12450h 256gb Ssd 8gb Cor Cinza",
-    "preco": "R$3.399,00",
-    "link": "https://meli.la/1ZirujA",
-    "precoOriginal": "R$4.999,00",
-    "desconto": 32,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_867542-MLA99527267704_122025-F.jpg"
   }
 ]
