@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Samsung Smart TV 55\" Mini LED 4K M75H 26/2027",
+    "preco": "R$2.920,00",
+    "link": "https://meli.la/2r47bbo",
+    "precoOriginal": "R$4.299,00",
+    "desconto": 32,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_615876-MLA116061870194_092026-F.jpg"
+  },
+  {
     "titulo": "Impressora Creality 3D Ender-3 V3 Se 220mm x 220mm x 250mm",
     "preco": "R$1.311,00",
     "link": "https://meli.la/2QApgCL",
@@ -286,11 +294,5 @@
     "precoOriginal": "R$799,00",
     "desconto": 32,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_967033-MLB121427754550_122026-F.jpg"
-  },
-  {
-    "titulo": "Headset Gamer Mchose X9 Trimodo Com Microfone Ia",
-    "preco": "R$332,61",
-    "link": "https://meli.la/1pkBYAh",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_832148-CBT121355966484_122026-F.jpg"
   }
 ]
