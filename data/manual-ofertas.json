@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Ssd Kingston Nv3 500gb M.2 2280 Nvme Pcie 4.0 5000mb/s",
+    "preco": "R$667,46",
+    "link": "https://meli.la/1HGDQsh",
+    "precoOriginal": "R$858,17",
+    "desconto": 22,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_619509-MLA118552449350_102026-F.jpg"
+  },
+  {
     "titulo": "Tablet Lenovo Tab 10.1¨ Wifi 5 64gb 4gb De Ram Android 14 Cinza",
     "preco": "R$936,04",
     "link": "https://meli.la/2v5VUba",
@@ -283,11 +291,5 @@
     "preco": "R$3.199,00",
     "link": "https://meli.la/18Jm3hZ",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_993199-MLA99451678190_112025-F.jpg"
-  },
-  {
-    "titulo": "Smart Tv Samsung 32'' Hd Tizen Hdr Wi-fi Hdmi Monitor Bivolt Preta Preto",
-    "preco": "R$979,00",
-    "link": "https://meli.la/2fPd3bx",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_990428-MLA120708361838_112026-F.jpg"
   }
 ]
