@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "Câmera Webcam Logitech C920e Full Hd 1080p Notebook C Caixa",
+    "preco": "R$289,39",
+    "link": "https://meli.la/2ZPMoj2",
+    "precoOriginal": "R$325,00",
+    "desconto": 11,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_977923-MLB121246329182_122026-F.jpg",
+    "cupom": "Preço com cupom: ative na página do produto"
+  },
+  {
     "titulo": "Memória Ram Para Pc Ddr4 16gb 3200mhz Kingston Fury Beast Kf",
     "preco": "R$989,50",
     "link": "https://meli.la/2zc94jL",
@@ -281,11 +290,5 @@
     "preco": "R$149,00",
     "link": "https://meli.la/2eCieKs",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_730568-MLA99983575997_112025-F.jpg"
-  },
-  {
-    "titulo": "Monitor Philips 27 120hz 1ms Gaming Adaptive-sync Alto-falantes 271v8lab3",
-    "preco": "R$611,99",
-    "link": "https://meli.la/1zgonj6",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_833840-MLA99988239217_112025-F.jpg"
   }
 ]
