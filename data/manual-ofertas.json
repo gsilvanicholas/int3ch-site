@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Kit De Aula E Palestra Com Microfone - Thotem T8 Full, 35w",
+    "preco": "R$1.438,00",
+    "link": "https://meli.la/2z364Rm",
+    "precoOriginal": "R$1.673,00",
+    "desconto": 14,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_844485-MLB113976234656_072026-F.jpg"
+  },
+  {
     "titulo": "Notebook Samsung Galaxy Book4 Intel Core 5-120U, Windows 11 Home, 8GB, 512GB SSD, Iris Xe, 15.6\" Full HD LED, 1.55kg",
     "preco": "R$3.956,00",
     "link": "https://meli.la/1vYiuvc",
@@ -287,11 +295,5 @@
     "precoOriginal": "R$529,00",
     "desconto": 39,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_721001-MLB124359155193_122026-F.jpg"
-  },
-  {
-    "titulo": "Soundbar Trust Arys, Usb, 12w Rms, Preto",
-    "preco": "R$154,51",
-    "link": "https://meli.la/1egzsTg",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_802531-MLA96878535885_102025-F.jpg"
   }
 ]
