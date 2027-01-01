@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Impressora multifuncional monocromática HP LaserJet 432fdn",
+    "preco": "R$2.100,00",
+    "link": "https://meli.la/2RCMiLp",
+    "precoOriginal": "R$3.811,00",
+    "desconto": 45,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_723647-MLA99993570353_112025-F.jpg"
+  },
+  {
     "titulo": "No Break Nobreak Ragtech Senoidal Puro 1200VA 840W Bivolt Preto",
     "preco": "R$699,99",
     "link": "https://meli.la/2kVQejW",
@@ -279,11 +287,5 @@
     "precoOriginal": "R$3.799,00",
     "desconto": 34,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_789737-MLA107800492909_022026-F.jpg"
-  },
-  {
-    "titulo": "Controle Playstation Dualshock 4 Sony Cor Preto Ps4",
-    "preco": "R$133,97",
-    "link": "https://meli.la/2wsGVkj",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_831444-MLA84549024692_052025-F.jpg"
   }
 ]
