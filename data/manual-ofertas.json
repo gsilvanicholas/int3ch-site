@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Smart TV Hisense HI-QLED 4K 55\" Polegadas com Dolby Atmos, Dolby Gaming e Alexa - 55Q6QV",
+    "preco": "R$2.299,00",
+    "link": "https://meli.la/1Pw2RSm",
+    "precoOriginal": "R$2.799,00",
+    "desconto": 18,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_939369-MLB122494464013_112026-F.jpg"
+  },
+  {
     "titulo": "Amazon Fire TV Stick Full HD 1080p com Alexa Integrada e Wi-Fi",
     "preco": "R$365,00",
     "link": "https://meli.la/2mykLhz",
@@ -292,13 +300,5 @@
     "preco": "R$189,99",
     "link": "https://meli.la/2dbx2cf",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_836075-MLB124362590403_122026-F.jpg"
-  },
-  {
-    "titulo": "Smart Tv Monitor 43'' Samsung Fhd Ls43f6000fgxzd - Preto",
-    "preco": "R$1.670,00",
-    "link": "https://meli.la/2Sm3DZf",
-    "precoOriginal": "R$2.299,00",
-    "desconto": 27,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_893483-MLA101918794951_122025-F.jpg"
   }
 ]
