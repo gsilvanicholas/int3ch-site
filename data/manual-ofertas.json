@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Fone de Ouvido Over-Ear - JBL Live 780NC - ANC Adaptativo 2.0 com Hi-Res, Som Espacial, Bluetooth LE, Multiponto, até 80h de Bateria e 6 Microfones - Preto",
+    "preco": "R$658,50",
+    "link": "https://meli.la/1oxH7oM",
+    "precoOriginal": "R$799,00",
+    "desconto": 18,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_924844-MLA114809194929_072026-F.jpg"
+  },
+  {
     "titulo": "Smart TV Hisense HI-QLED 4K 55\" Polegadas com Dolby Atmos, Dolby Gaming e Alexa - 55Q6QV",
     "preco": "R$2.299,00",
     "link": "https://meli.la/1Pw2RSm",
@@ -294,11 +302,5 @@
     "precoOriginal": "R$457,03",
     "desconto": 21,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_887186-CBT122547943651_112026-F.jpg"
-  },
-  {
-    "titulo": "Xiaomi Black Shark T23 Fones Bluetooth 5.4 Com Graves Fortes",
-    "preco": "R$189,99",
-    "link": "https://meli.la/2dbx2cf",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_836075-MLB124362590403_122026-F.jpg"
   }
 ]
