@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Monitor LG UltraGear - Tela VA FHD 32”, 144Hz nativo, 1ms (MBR), AMD FreeSync, HDR10, sRGB 99%, Preto - 32G403B",
+    "preco": "R$1.044,00",
+    "link": "https://meli.la/2kx1bP6",
+    "precoOriginal": "R$1.448,00",
+    "desconto": 28,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_738730-MLA121077817460_122026-F.jpg"
+  },
+  {
     "titulo": "Notebook Dell Dc15-c3100-a20 15.6 Fhd Core3 8gb 512gb W11",
     "preco": "R$3.905,00",
     "link": "https://meli.la/2utH2Sb",
@@ -294,11 +302,5 @@
     "precoOriginal": "R$299,00",
     "desconto": 36,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_810644-MLA99552783268_122025-F.jpg"
-  },
-  {
-    "titulo": "Mouse Gamer Attack Shark V2 Air Tri Mode 8k",
-    "preco": "R$307,37",
-    "link": "https://meli.la/33DBgtE",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_610159-CBT123193820279_122026-F.jpg"
   }
 ]
