@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Fonte Cooler Master Mwe Gold 650 V3, 650w, Atx 3.1, 80 Plus Preto",
+    "preco": "R$398,05",
+    "link": "https://meli.la/1CtoTA1",
+    "precoOriginal": "R$484,40",
+    "desconto": 18,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_870522-MLA100008316699_122025-F.jpg"
+  },
+  {
     "titulo": "LG UltraGear Monitor Gamer 25\" IPS 200Hz, 1ms (GtG), Full HD (1920x1080), HDR10, NVIDIA G-SYNC AMD, FreeSync Premium, sRGB 99%, Preto - 25G523B",
     "preco": "R$799,00",
     "link": "https://meli.la/1hTuyDf",
@@ -284,13 +292,5 @@
     "preco": "R$2.506,00",
     "link": "https://meli.la/2SosL52",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_833586-MLA108501890077_032026-F.jpg"
-  },
-  {
-    "titulo": "Kit De Aula E Palestra Com Microfone - Thotem T8 Full, 35w",
-    "preco": "R$1.438,00",
-    "link": "https://meli.la/2z364Rm",
-    "precoOriginal": "R$1.673,00",
-    "desconto": 14,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_844485-MLB113976234656_072026-F.jpg"
   }
 ]
